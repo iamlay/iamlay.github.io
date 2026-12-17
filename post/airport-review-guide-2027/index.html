@@ -1,0 +1,1560 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222"><meta name="generator" content="Hexo 8.1.1">
+
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+  <meta name="google-site-verification" content="bdLSZKDAikc4SOPIlDwwuSFBawDGQU3GmqUWTzUM-rE">
+  <meta name="baidu-site-verification" content="codeva-lCWvLLHuj5">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3825645052664031"
+     crossorigin="anonymous"></script>
+  <meta name="baidu-site-verification" content="true">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css" integrity="sha256-AbA177XfpSnFEvgpYu1jMygiLabzPCJCRIBtR5jGc0k=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"www.iamlay.com","root":"/","images":"/images","scheme":"Gemini","darkmode":false,"version":"8.13.1","exturl":true,"sidebar":{"position":"left","display":"post","padding":18,"offset":12},"copycode":{"enable":false,"style":null},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":"gitalk","storage":true,"lazyload":false,"nav":{"gitalk":{"ordcer":-1}},"activeClass":"gitalk"},"stickytabs":false,"motion":{"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.xml","localsearch":{"enable":true,"trigger":"auto","top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js"></script>
+
+    <meta name="description" content="参考 2026 年 12 月跨境网络基准快照，横向整理 14 家主流机场服务商（覆盖旗舰专线、全球家宽、综合主力与按量备用四大梯队）的线路架构、协议演进、套餐门槛、AI 与流媒体解锁标称及短板边界，附全平台客户端矩阵与防跑路选型准则。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2027 稳定机场推荐与横向评测：14 家专线、家宽与按量方案对比及选型避坑指南">
+<meta property="og:url" content="https://www.iamlay.com/post/airport-review-guide-2027/index.html">
+<meta property="og:site_name" content="以技术之名">
+<meta property="og:description" content="参考 2026 年 12 月跨境网络基准快照，横向整理 14 家主流机场服务商（覆盖旗舰专线、全球家宽、综合主力与按量备用四大梯队）的线路架构、协议演进、套餐门槛、AI 与流媒体解锁标称及短板边界，附全平台客户端矩阵与防跑路选型准则。">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-12-17T08:30:00.000Z">
+<meta property="article:modified_time" content="2026-12-17T08:50:00.000Z">
+<meta property="article:author" content="Ray">
+<meta property="article:tag" content="AnyTLS">
+<meta property="article:tag" content="IEPL专线">
+<meta property="article:tag" content="VPN">
+<meta property="article:tag" content="机场评测">
+<meta property="article:tag" content="科学上网">
+<meta property="article:tag" content="选型指南">
+<meta name="twitter:card" content="summary">
+
+
+<link rel="canonical" href="https://www.iamlay.com/post/airport-review-guide-2027/">
+
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://www.iamlay.com/post/airport-review-guide-2027/","path":"post/airport-review-guide-2027/","title":"2027 稳定机场推荐与横向评测：14 家专线、家宽与按量方案对比及选型避坑指南"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>2027 稳定机场推荐与横向评测：14 家专线、家宽与按量方案对比及选型避坑指南 | 以技术之名</title>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-170943611-2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-170943611-2');
+</script>
+  <script src="/js/third-party/analytics/baidu-analytics.js"></script>
+  <script async src="https://hm.baidu.com/hm.js?2fdaf8ee633a188c5649eefea79b28b3"></script>
+
+
+
+
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+<!-- hexo injector head_end start --><script async defer data-website-id="fad553b1-b94d-4311-8d52-913dc067e883" src="https://tongji.iamlay.com/script.js"></script><!-- hexo injector head_end end --></head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <header class="header" itemscope itemtype="http://schema.org/WPHeader">
+      <div class="header-inner"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">以技术之名</p>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">以技术之名</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger">
+        <i class="fa fa-search fa-fw fa-lg"></i>
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-chatgpt"><a href="/chatgpt" rel="section"><i class="fa fa-comment-dots fa-fw"></i>AI体验</a></li><li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>站点地图</a></li><li class="menu-item menu-item-links"><a href="/links/" rel="section"><i class="fa fa-link fa-fw"></i>友情链接</a></li>
+      <li class="menu-item menu-item-search">
+        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
+        </a>
+      </li>
+  </ul>
+</nav>
+
+
+
+  <div class="search-pop-overlay">
+    <div class="popup search-popup"><div class="search-header">
+  <span class="search-icon">
+    <i class="fa fa-search"></i>
+  </span>
+  <div class="search-input-container">
+    <input autocomplete="off" autocapitalize="off" maxlength="80"
+           placeholder="搜索..." spellcheck="false"
+           type="search" class="search-input">
+  </div>
+  <span class="popup-btn-close" role="button">
+    <i class="fa fa-times-circle"></i>
+  </span>
+</div>
+<div class="search-result-container no-result">
+  <div class="search-result-icon">
+    <i class="fa fa-spinner fa-pulse fa-5x"></i>
+  </div>
+</div>
+
+    </div>
+  </div>
+
+</div>
+        
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-4"><a class="nav-link" href="#ap-top"><span class="nav-number">1.</span> <span class="nav-text">1先定场景，再看价格</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#ap-top"><span class="nav-number">2.</span> <span class="nav-text">2警惕新协议客户端代差</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#ap-top"><span class="nav-number">3.</span> <span class="nav-text">3算清倍率与重置规则</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#ap-top"><span class="nav-number">4.</span> <span class="nav-text">4主力 + 备用双活与月付风控</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80%E3%80%8130-%E7%A7%92%E5%9C%BA%E6%99%AF%E5%8C%96%E6%99%BA%E8%83%BD%E9%80%89%E5%9E%8B"><span class="nav-number">5.</span> <span class="nav-text">一、30 秒场景化智能选型</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BA%8C%E3%80%8114-%E5%AE%B6%E6%9C%8D%E5%8A%A1%E5%95%86%E5%8D%A1%E7%89%87%E8%AF%84%E6%B5%8B%E4%B8%8E%E5%A4%9A%E7%BB%B4%E7%AD%9B%E9%80%89"><span class="nav-number">6.</span> <span class="nav-text">二、14 家服务商卡片评测与多维筛选</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#ap-tag"><span class="nav-number">6.1.</span> <span class="nav-text">TAG 机场</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#ap-wgetcloud"><span class="nav-number">6.2.</span> <span class="nav-text">WgetCloud（原 GaCloud）</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#ap-yuntu"><span class="nav-number">6.3.</span> <span class="nav-text">云图机场</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#ap-boostnet"><span class="nav-number">6.4.</span> <span class="nav-text">BoostNet</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#ap-youtu"><span class="nav-number">6.5.</span> <span class="nav-text">悠兔机场（Youtu）</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#ap-jisucloud"><span class="nav-number">6.6.</span> <span class="nav-text">极速Cloud</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#ap-xingdaomeng"><span class="nav-number">6.7.</span> <span class="nav-text">星岛梦</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#ap-u1s1"><span class="nav-number">6.8.</span> <span class="nav-text">U1S1（有一说一）</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#ap-kuajieyun"><span class="nav-number">6.9.</span> <span class="nav-text">跨界云</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#ap-cokecloud"><span class="nav-number">6.10.</span> <span class="nav-text">CokeCloud（可乐云）</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#ap-kunpeng"><span class="nav-number">6.11.</span> <span class="nav-text">鲲鹏加速</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#ap-shanshuiyun"><span class="nav-number">6.12.</span> <span class="nav-text">山水云</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#ap-mojie"><span class="nav-number">6.13.</span> <span class="nav-text">魔戒机场</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#ap-nexitally"><span class="nav-number">6.14.</span> <span class="nav-text">Nexitally（奶昔机场）</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%89%E3%80%81%E5%85%A8%E7%BB%B4%E5%BA%A6%E6%A0%B8%E5%BF%83%E5%8F%82%E6%95%B0%E6%A8%AA%E5%90%91%E5%AF%B9%E6%AF%94%E8%A1%A8"><span class="nav-number">7.</span> <span class="nav-text">三、全维度核心参数横向对比表</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%9B%9B%E3%80%812027-%E8%B7%A8%E5%A2%83%E7%BD%91%E7%BB%9C%E6%9E%B6%E6%9E%84%E3%80%81%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%B8%8E%E9%98%B2%E8%B7%91%E8%B7%AF%E7%99%BD%E7%9A%AE%E4%B9%A6"><span class="nav-number">8.</span> <span class="nav-text">四、2027 跨境网络架构、客户端与防跑路白皮书</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#ap-whitepaper"><span class="nav-number">8.1.</span> <span class="nav-text">国内公网中转洗牌后的三条路径</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#ap-whitepaper"><span class="nav-number">8.2.</span> <span class="nav-text">地域省墙差异与晚高峰实测法则</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#ap-whitepaper"><span class="nav-number">8.3.</span> <span class="nav-text">底层传输等级对比</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#ap-whitepaper"><span class="nav-number">8.4.</span> <span class="nav-text">2027 主流代理协议演进</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#ap-whitepaper"><span class="nav-number">8.5.</span> <span class="nav-text">坚持月付，不囤长年费</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#ap-whitepaper"><span class="nav-number">8.6.</span> <span class="nav-text">陌生新站单充不超 ¥100</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#ap-whitepaper"><span class="nav-number">8.7.</span> <span class="nav-text">主力 + 备用双活组合</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#ap-whitepaper"><span class="nav-number">8.8.</span> <span class="nav-text">下单前必查的 4 个隐形细节</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BA%94%E3%80%81%E9%80%89%E5%9E%8B%E4%B8%8E%E5%AE%9E%E6%88%98%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%EF%BC%88FAQ%EF%BC%89"><span class="nav-number">9.</span> <span class="nav-text">五、选型与实战常见问题（FAQ）</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%8F%82%E8%80%83%E6%9D%A5%E6%BA%90%E4%B8%8E%E7%BB%B4%E6%8A%A4%E8%AF%B4%E6%98%8E"><span class="nav-number">10.</span> <span class="nav-text">参考来源与维护说明</span></a></li></ol></div>
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author site-overview-item animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+  <p class="site-author-name" itemprop="name">Ray</p>
+  <div class="site-description" itemprop="description">为信仰而生</div>
+</div>
+<div class="site-state-wrap site-overview-item animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">62</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+        <span class="site-state-item-count">16</span>
+        <span class="site-state-item-name">分类</span>
+      </div>
+      <div class="site-state-item site-state-tags">
+        <span class="site-state-item-count">51</span>
+        <span class="site-state-item-name">标签</span>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author site-overview-item animated">
+      <span class="links-of-author-item">
+        <a href="/" title="GitHub → ">GitHub</a>
+      </span>
+      <span class="links-of-author-item">
+        <span class="exturl" data-url="bWFpbHRvOmlhbWxheXNoYXJlQGdtYWlsLmNvbQ==" title="E-Mail → mailto:iamlayshare@gmail.com"><i class="fa fa-envelope fa-fw"></i>E-Mail</span>
+      </span>
+  </div>
+
+
+
+        </div>
+      </div>
+    </div>
+  </aside>
+  <div class="sidebar-dimmer"></div>
+
+
+    </header>
+
+    
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up"></i>
+    <span>0%</span>
+  </div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://www.iamlay.com/post/airport-review-guide-2027/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="name" content="Ray">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="以技术之名">
+      <meta itemprop="description" content="为信仰而生">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="2027 稳定机场推荐与横向评测：14 家专线、家宽与按量方案对比及选型避坑指南 | 以技术之名">
+      <meta itemprop="description" content="参考 2026 年 12 月跨境网络基准快照，横向整理 14 家主流机场服务商（覆盖旗舰专线、全球家宽、综合主力与按量备用四大梯队）的线路架构、协议演进、套餐门槛、AI 与流媒体解锁标称及短板边界，附全平台客户端矩阵与防跑路选型准则。">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          2027 稳定机场推荐与横向评测：14 家专线、家宽与按量方案对比及选型避坑指南
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
+
+      <time title="创建时间：2026-12-17 16:30:00 / 修改时间：16:50:00" itemprop="dateCreated datePublished" datetime="2026-12-17T16:30:00+08:00">2026-12-17</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E7%BD%91%E7%BB%9C%E5%B7%A5%E5%85%B7/" itemprop="url" rel="index"><span itemprop="name">网络工具</span></a>
+        </span>
+    </span>
+
+  
+    <span class="post-meta-item" title="阅读次数" id="busuanzi_container_page_pv">
+      <span class="post-meta-item-icon">
+        <i class="far fa-eye"></i>
+      </span>
+      <span class="post-meta-item-text">阅读次数：</span>
+      <span id="busuanzi_value_page_pv"></span>
+    </span>
+</div>
+
+	
+            <div class="post-description">参考 2026 年 12 月跨境网络基准快照，横向整理 14 家主流机场服务商（覆盖旗舰专线、全球家宽、综合主力与按量备用四大梯队）的线路架构、协议演进、套餐门槛、AI 与流媒体解锁标称及短板边界，附全平台客户端矩阵与防跑路选型准则。</div>
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+        <p>先把结论放在最前面：<strong>选机场不要迷信“几十块钱一年无限流量”，也不要只看白天的测速截图</strong>。本文参考 <span class="exturl" data-url="aHR0cHM6Ly9qaWNoYW5nLm14c29uZy5jb20v">星梦评测（jichang.mxsong.com）<i class="fa fa-external-link-alt"></i></span> 的 <strong>2026 年 12 月基准快照</strong>，横向梳理 <strong>14 家主流跨境代理服务商</strong>（覆盖旗舰商务专线、全球节点与家宽、综合主力均衡、高性价比与按量备用四大梯队），并整理了场景速配、全维度参数对比、AnyTLS&#x2F;VLESS 协议演进、全平台客户端兼容矩阵以及防跑路选型准则。</p>
+<blockquote>
+<p><strong>口径提示</strong>：本文为公开资料与参考快照的结构化整理，<strong>未对全部 14 家进行独立晚高峰实时测速或逐项审计</strong>；下单前务必以面板实时价格与条款为准，优先小额月付试错。文中仅 <strong>TAG 机场</strong>、<strong>WgetCloud</strong> 与 <strong>CokeCloud（可乐云）</strong> 附带本站站长邀请链接，其余 11 家已移除原参考页推广参数。</p>
+</blockquote>
+<span id="more"></span>
+
+
+<style>
+.post-body .ap-wrap{--ap-navy:#0f253d;--ap-navy-2:#1a3654;--ap-gold:#a67c2e;--ap-gold-bg:#fbf5e8;--ap-gold-bd:#ead6a8;--ap-emerald:#0c7a5f;--ap-emerald-bg:#ecfdf5;--ap-emerald-bd:#a7f3d0;--ap-blue:#1d4ed8;--ap-blue-bg:#eff6ff;--ap-blue-bd:#bfdbfe;--ap-teal:#0f766e;--ap-teal-bg:#f0fdfa;--ap-teal-bd:#99f6e4;--ap-rose:#be123c;--ap-rose-bg:#fff1f2;--ap-rose-bd:#fecdd3;--ap-ink:#0f172a;--ap-sub:#475569;--ap-muted:#64748b;--ap-line:#e2e8f0;--ap-soft:#f8fafc;--ap-card:#ffffff;color:var(--ap-ink);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65;margin:12px 0 28px}
+.post-body .ap-wrap *{box-sizing:border-box}
+.post-body .ap-wrap a,.post-body .ap-wrap .exturl{border-bottom:none!important;text-decoration:none!important}
+.post-body .ap-wrap ul,.post-body .ap-wrap ol{margin:0;padding:0;list-style:none}
+.post-body .ap-wrap h3,.post-body .ap-wrap h4{margin:0;padding:0;border:none;line-height:1.35}
+.post-body .ap-wrap p{margin:0}
+/* Hero */
+.ap-hero{background:linear-gradient(135deg,#0c1b2e 0%,#152e4a 58%,#1e3f63 100%);color:#f8fafc;border-radius:16px;padding:26px 26px 22px;position:relative;overflow:hidden;box-shadow:0 14px 32px -12px rgba(15,37,61,.35)}
+.ap-hero:after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(212,168,83,.24),transparent 68%);pointer-events:none}
+.ap-hero-eyebrow{display:inline-flex;align-items:center;gap:8px;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font-size:12px;color:#e2e8f0;letter-spacing:.02em;margin-bottom:12px}
+.ap-dot{width:7px;height:7px;border-radius:50%;background:#34d399;box-shadow:0 0 0 3px rgba(52,211,153,.25)}
+.ap-hero-title{font-size:24px;font-weight:700;color:#ffffff;letter-spacing:-.01em;margin-bottom:8px}
+.ap-hero-sub{font-size:14px;color:#cbd5e1;max-width:660px;margin-bottom:18px}
+.ap-kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.ap-kpi{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px 14px}
+.ap-kpi-val{font-size:18px;font-weight:700;color:#f4d38c;font-variant-numeric:tabular-nums;line-height:1.25}
+.ap-kpi-lbl{font-size:12px;color:#cbd5e1;margin-top:3px}
+/* Notice & Quick Points */
+.ap-notice{margin-top:14px;background:#fffbeb;border:1px solid #fde68a;border-left:4px solid #d97706;border-radius:10px;padding:12px 15px;font-size:13px;color:#78350f}
+.ap-notice strong{color:#92400e}
+.post-body .ap-wrap .ap-notice .exturl{color:#92400e!important;border-bottom:1px dashed #d97706!important;font-weight:600}
+.ap-quick-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:16px}
+.ap-quick-item{background:var(--ap-card);border:1px solid var(--ap-line);border-radius:12px;padding:14px 16px;box-shadow:0 2px 8px rgba(15,23,42,.03)}
+.ap-quick-num{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:6px;background:var(--ap-navy);color:#f4d38c;font-size:12px;font-weight:700;margin-right:7px;vertical-align:1px}
+.ap-quick-item h4{font-size:14.5px;font-weight:700;color:var(--ap-ink);margin-bottom:6px}
+.ap-quick-item p{font-size:13px;color:var(--ap-sub);line-height:1.6}
+/* Advisor */
+.ap-advisor{background:var(--ap-card);border:1px solid var(--ap-line);border-radius:16px;padding:20px;box-shadow:0 6px 20px -8px rgba(15,23,42,.08);margin-top:14px}
+.ap-adv-row{margin-bottom:14px}
+.ap-adv-label{font-size:12.5px;font-weight:700;color:var(--ap-sub);margin-bottom:8px;letter-spacing:.02em}
+.ap-pills{display:flex;flex-wrap:wrap;gap:8px}
+.ap-pill{appearance:none;border:1px solid var(--ap-line);background:var(--ap-soft);color:var(--ap-sub);padding:6px 13px;border-radius:999px;font-size:13px;font-weight:500;cursor:pointer;transition:all .16s ease}
+.ap-pill:hover{border-color:#94a3b8;color:var(--ap-ink);background:#fff}
+.ap-pill.is-active{background:var(--ap-navy);border-color:var(--ap-navy);color:#ffffff;box-shadow:0 4px 12px -4px rgba(15,37,61,.45)}
+.ap-adv-results{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px;padding-top:16px;border-top:1px dashed var(--ap-line)}
+.ap-rec-card{background:var(--ap-soft);border:1px solid var(--ap-line);border-radius:12px;padding:14px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .16s ease,box-shadow .16s ease}
+.ap-rec-card:hover{transform:translateY(-2px);box-shadow:0 8px 18px -8px rgba(15,23,42,.12);background:#fff}
+.ap-rec-top{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:6px}
+.ap-rec-rank{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--ap-gold-bg);color:var(--ap-gold);border:1px solid var(--ap-gold-bd)}
+.ap-rec-price{font-size:13px;font-weight:700;color:var(--ap-navy);font-variant-numeric:tabular-nums}
+.ap-rec-name{font-size:15.5px;font-weight:700;color:var(--ap-ink);margin-bottom:6px}
+.ap-rec-reasons{font-size:12.5px;color:var(--ap-sub);line-height:1.55;margin-bottom:10px}
+.ap-rec-reasons span{display:block;padding-left:12px;position:relative;margin-bottom:2px}
+.ap-rec-reasons span:before{content:"•";position:absolute;left:0;color:var(--ap-emerald);font-weight:700}
+.ap-rec-actions{display:flex;gap:8px;align-items:center;margin-top:auto}
+.ap-btn-sm{display:inline-flex;align-items:center;justify-content:center;padding:5px 11px;border-radius:8px;font-size:12px;font-weight:600;cursor:pointer;transition:all .15s ease}
+.ap-btn-primary{background:var(--ap-navy);color:#fff!important}
+.ap-btn-primary:hover{background:var(--ap-navy-2)}
+.ap-btn-ghost{background:#fff;border:1px solid var(--ap-line);color:var(--ap-ink)!important}
+.ap-btn-ghost:hover{border-color:#94a3b8;background:#f1f5f9}
+/* Filter bar */
+.ap-filter-box{background:var(--ap-card);border:1px solid var(--ap-line);border-radius:14px;padding:14px 16px;margin:14px 0 18px;box-shadow:0 2px 10px rgba(15,23,42,.03)}
+.ap-tier-tabs{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:12px;border-bottom:1px solid var(--ap-line);margin-bottom:12px}
+.ap-tab-btn{appearance:none;border:1px solid transparent;background:var(--ap-soft);color:var(--ap-sub);padding:6px 12px;border-radius:9px;font-size:13px;font-weight:600;cursor:pointer;transition:all .15s ease;display:inline-flex;align-items:center;gap:6px}
+.ap-tab-btn:hover{background:#e2e8f0;color:var(--ap-ink)}
+.ap-tab-btn.is-active{background:var(--ap-navy);color:#fff}
+.ap-tab-cnt{font-size:11px;padding:1px 6px;border-radius:999px;background:rgba(15,23,42,.08)}
+.ap-tab-btn.is-active .ap-tab-cnt{background:rgba(255,255,255,.18);color:#f4d38c}
+.ap-chip-row{display:flex;flex-wrap:wrap;align-items:center;gap:7px}
+.ap-chip-btn{appearance:none;border:1px solid var(--ap-line);background:#fff;color:var(--ap-sub);padding:4px 10px;border-radius:999px;font-size:12px;font-weight:500;cursor:pointer;transition:all .15s ease}
+.ap-chip-btn:hover{border-color:#94a3b8;color:var(--ap-ink)}
+.ap-chip-btn.is-active{background:var(--ap-blue-bg);border-color:var(--ap-blue-bd);color:var(--ap-blue);font-weight:600}
+.ap-count-hint{margin-left:auto;font-size:12px;color:var(--ap-muted)}
+/* Provider Cards */
+.ap-cards{display:flex;flex-direction:column;gap:18px}
+.ap-card{background:var(--ap-card);border:1px solid var(--ap-line);border-radius:16px;padding:20px 22px;box-shadow:0 6px 20px -10px rgba(15,23,42,.09);transition:border-color .18s ease,box-shadow .18s ease;scroll-margin-top:24px}
+.ap-card:hover{border-color:#cbd5e1;box-shadow:0 12px 26px -12px rgba(15,23,42,.14)}
+.ap-card.is-featured{border-color:var(--ap-gold-bd);background:linear-gradient(180deg,#fffdf8 0%,#ffffff 90px)}
+.ap-card.ap-hidden{display:none}
+.ap-card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+.ap-card-id{display:flex;align-items:flex-start;gap:11px;min-width:0}
+.ap-rank-badge{flex:none;width:36px;height:36px;border-radius:10px;background:var(--ap-navy);color:#f4d38c;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;font-variant-numeric:tabular-nums}
+.ap-card.is-featured .ap-rank-badge{background:linear-gradient(135deg,#b8892d,#8d6418);color:#fff}
+.ap-title-row{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.ap-card-name{font-size:18px;font-weight:800;color:var(--ap-ink)}
+.ap-tier{display:inline-flex;align-items:center;padding:2px 9px;border-radius:999px;font-size:11.5px;font-weight:700;border:1px solid transparent}
+.ap-tier-flagship{background:var(--ap-gold-bg);color:var(--ap-gold);border-color:var(--ap-gold-bd)}
+.ap-tier-global{background:var(--ap-teal-bg);color:var(--ap-teal);border-color:var(--ap-teal-bd)}
+.ap-tier-balanced{background:var(--ap-blue-bg);color:var(--ap-blue);border-color:var(--ap-blue-bd)}
+.ap-tier-value{background:var(--ap-emerald-bg);color:var(--ap-emerald);border-color:var(--ap-emerald-bd)}
+.ap-meta-sub{font-size:12px;color:var(--ap-muted);margin-top:3px}
+.ap-price-box{text-align:right;flex:none;background:var(--ap-soft);border:1px solid var(--ap-line);border-radius:10px;padding:7px 12px}
+.ap-price-main{font-size:16px;font-weight:800;color:var(--ap-navy);font-variant-numeric:tabular-nums;line-height:1.25}
+.ap-price-sub{font-size:11.5px;color:var(--ap-muted);margin-top:2px}
+.ap-tagline{background:var(--ap-soft);border-left:3px solid var(--ap-navy);border-radius:0 9px 9px 0;padding:10px 13px;font-size:13.5px;color:#334155;margin-bottom:14px}
+.ap-spec-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin-bottom:12px}
+.ap-spec{background:#fcfdff;border:1px solid #edf2f7;border-radius:10px;padding:9px 12px}
+.ap-spec-k{font-size:11.5px;color:var(--ap-muted);font-weight:600;margin-bottom:2px}
+.ap-spec-v{font-size:13px;color:var(--ap-ink);font-weight:500}
+.ap-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.ap-tag{display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:6px;font-size:12px;font-weight:600;background:#f1f5f9;color:#334155}
+.ap-tag-ok{background:var(--ap-emerald-bg);color:var(--ap-emerald)}
+.ap-tag-warn{background:#fffbeb;color:#b45309}
+.ap-tag-coupon{background:#eef2ff;color:#4338ca;border:1px dashed #a5b4fc;cursor:pointer}
+.ap-tag-coupon:hover{background:#e0e7ff}
+/* Plans */
+.ap-plans{border:1px solid var(--ap-line);border-radius:11px;overflow:hidden;margin-bottom:14px}
+.ap-plans-hd{background:#f8fafc;padding:7px 12px;font-size:12px;font-weight:700;color:var(--ap-sub);border-bottom:1px solid var(--ap-line);display:flex;justify-content:space-between;align-items:center}
+.ap-plan-row{display:grid;grid-template-columns:1.25fr 1fr 1.15fr 1.5fr;gap:8px;padding:8px 12px;font-size:12.5px;border-bottom:1px solid #f1f5f9;align-items:center}
+.ap-plan-row:last-child{border-bottom:none}
+.ap-plan-name{font-weight:700;color:var(--ap-ink)}
+.ap-plan-tr{color:var(--ap-sub);font-variant-numeric:tabular-nums}
+.ap-plan-pr{font-weight:700;color:var(--ap-navy);font-variant-numeric:tabular-nums}
+.ap-plan-nt{color:var(--ap-muted);font-size:12px}
+/* Pros & Cons */
+.ap-pc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:14px}
+.ap-pros,.ap-cons{border-radius:11px;padding:11px 13px;font-size:12.8px}
+.ap-pros{background:var(--ap-emerald-bg);border:1px solid var(--ap-emerald-bd)}
+.ap-cons{background:var(--ap-rose-bg);border:1px solid var(--ap-rose-bd)}
+.ap-pc-title{font-size:12px;font-weight:800;margin-bottom:6px;display:flex;align-items:center;gap:5px}
+.ap-pros .ap-pc-title{color:var(--ap-emerald)}
+.ap-cons .ap-pc-title{color:var(--ap-rose)}
+.ap-pros li,.ap-cons li{position:relative;padding-left:14px;margin-bottom:4px;color:#1e293b;line-height:1.55}
+.ap-pros li:last-child,.ap-cons li:last-child{margin-bottom:0}
+.ap-pros li:before{content:"✓";position:absolute;left:0;color:var(--ap-emerald);font-weight:800}
+.ap-cons li:before{content:"!";position:absolute;left:2px;color:var(--ap-rose);font-weight:800}
+/* Footer */
+.ap-card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:12px;border-top:1px solid #f1f5f9}
+.ap-foot-note{font-size:12px;color:var(--ap-muted)}
+.ap-foot-btns{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ap-cta,.post-body .ap-wrap .ap-foot-btns .exturl{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:9px;font-size:13px;font-weight:700;background:var(--ap-navy);color:#fff!important;cursor:pointer;transition:all .15s ease;line-height:1.4}
+.ap-cta:hover,.post-body .ap-wrap .ap-foot-btns .exturl:hover{background:var(--ap-navy-2);color:#fff!important;transform:translateY(-1px)}
+.post-body .ap-wrap .ap-foot-btns .exturl i{font-size:11px;opacity:.85;margin-left:2px}
+.ap-cta-sub{display:inline-flex;align-items:center;gap:5px;padding:7px 12px;border-radius:9px;font-size:12.5px;font-weight:600;background:#f8fafc;border:1px solid var(--ap-line);color:var(--ap-ink)!important}
+.ap-cta-sub:hover{background:#eef2f7;border-color:#94a3b8}
+.ap-pending{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:8px;font-size:12px;color:var(--ap-muted);background:#f8fafc;border:1px dashed #cbd5e1}
+/* Matrix Table */
+.ap-table-tools{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin:12px 0 10px}
+.ap-table-wrap{border:1px solid var(--ap-line);border-radius:14px;overflow-x:auto;background:#fff;box-shadow:0 4px 16px -8px rgba(15,23,42,.08)}
+.post-body .ap-wrap table.ap-matrix{width:100%;min-width:740px;border-collapse:separate;border-spacing:0;font-size:12.8px;margin:0}
+.post-body .ap-wrap table.ap-matrix th{background:#0f253d;color:#f8fafc;font-weight:700;text-align:left;padding:11px 11px;border:none;white-space:nowrap;font-size:12px}
+.post-body .ap-wrap table.ap-matrix td{padding:10px 11px;border-bottom:1px solid #edf2f7;border-left:none;border-right:none;border-top:none;vertical-align:middle;color:var(--ap-ink);background:#fff}
+.post-body .ap-wrap table.ap-matrix tr:last-child td{border-bottom:none}
+.post-body .ap-wrap table.ap-matrix tbody tr:hover td{background:#f8fafc}
+.post-body .ap-wrap table.ap-matrix th:first-child,.post-body .ap-wrap table.ap-matrix td:first-child{position:sticky;left:0;z-index:2;min-width:128px;box-shadow:2px 0 6px -4px rgba(15,23,42,.15)}
+.post-body .ap-wrap table.ap-matrix th:first-child{z-index:3;background:#0f253d}
+.ap-mx-link{font-weight:700;color:var(--ap-navy)!important}
+.ap-mx-link:hover{color:var(--ap-blue)!important}
+/* Whitepaper Tabs */
+.ap-wp-nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 14px}
+.ap-wp-panel{display:none}
+.ap-wp-panel.is-active{display:block}
+.ap-info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.ap-info-card{background:#fff;border:1px solid var(--ap-line);border-radius:14px;padding:16px 18px;box-shadow:0 3px 12px -6px rgba(15,23,42,.06)}
+.ap-info-card h4{font-size:15px;font-weight:800;color:var(--ap-navy);margin-bottom:10px}
+.ap-info-card li{position:relative;padding-left:15px;margin-bottom:8px;font-size:13.2px;color:#334155;line-height:1.6}
+.ap-info-card li:last-child{margin-bottom:0}
+.ap-info-card li:before{content:"▸";position:absolute;left:0;color:var(--ap-gold);font-weight:700}
+.ap-client-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.ap-client-card{background:#fff;border:1px solid var(--ap-line);border-radius:12px;padding:14px 16px}
+.ap-client-os{font-size:14px;font-weight:800;color:var(--ap-navy);margin-bottom:5px}
+.ap-client-apps{font-size:13px;font-weight:600;color:var(--ap-blue);margin-bottom:5px}
+.ap-client-tip{font-size:12.5px;color:var(--ap-sub);line-height:1.55}
+.ap-risk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px}
+.ap-risk-card{background:linear-gradient(180deg,#0f253d 0%,#163250 100%);color:#f8fafc;border-radius:13px;padding:15px 16px}
+.ap-risk-tag{display:inline-block;font-size:11px;font-weight:700;color:#f4d38c;background:rgba(244,211,140,.14);padding:2px 8px;border-radius:999px;margin-bottom:7px}
+.ap-risk-card h4{font-size:14.5px;font-weight:700;color:#fff;margin-bottom:6px}
+.ap-risk-card p{font-size:12.6px;color:#cbd5e1;line-height:1.6}
+/* FAQ Accordion */
+.ap-faq{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.ap-faq details{background:#fff;border:1px solid var(--ap-line);border-radius:12px;overflow:hidden;transition:border-color .15s ease}
+.ap-faq details[open]{border-color:#94a3b8;box-shadow:0 6px 16px -10px rgba(15,23,42,.12)}
+.ap-faq summary{cursor:pointer;padding:13px 16px;font-size:14.5px;font-weight:700;color:var(--ap-ink);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.ap-faq summary::-webkit-details-marker{display:none}
+.ap-faq summary:after{content:"+";font-size:18px;font-weight:400;color:var(--ap-muted);flex:none;line-height:1}
+.ap-faq details[open] summary:after{content:"−";color:var(--ap-navy)}
+.ap-faq-body{padding:0 16px 15px;font-size:13.4px;color:var(--ap-sub);line-height:1.7;border-top:1px solid #f1f5f9;padding-top:12px}
+/* Toast */
+.ap-toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(16px);background:#0f253d;color:#fff;padding:9px 18px;border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 12px 28px rgba(15,23,42,.3);opacity:0;pointer-events:none;transition:all .22s ease;z-index:9999}
+.ap-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+@media(max-width:760px){
+  .ap-kpi-grid{grid-template-columns:repeat(2,1fr)}
+  .ap-quick-grid,.ap-adv-results,.ap-spec-grid,.ap-pc-grid,.ap-info-grid,.ap-client-grid,.ap-risk-grid{grid-template-columns:1fr}
+  .ap-plan-row{grid-template-columns:1fr 1fr;gap:4px 10px}
+  .ap-plan-nt{grid-column:1 / -1}
+  .ap-price-box{text-align:left;width:100%}
+  .ap-card{padding:16px}
+  .ap-hero{padding:20px 18px}
+  .ap-hero-title{font-size:20px}
+}
+</style>
+<div class="ap-wrap" id="ap-top">
+  <div class="ap-hero">
+    <div class="ap-hero-eyebrow"><span class="ap-dot"></span>2026-12 基准快照 · 客观结构化横向评测</div>
+    <div class="ap-hero-title">2027 稳定机场推荐与跨境专线横向评测</div>
+    <p class="ap-hero-sub">摒弃“无限流量低价神站”营销话术，围绕 IEPL/IPLC 专线架构、AnyTLS/VLESS 协议演进、AI 与流媒体原生解锁及防跑路边界，系统拆解 14 家主流服务商的真实定位与短板。</p>
+    <div class="ap-kpi-grid">
+      <div class="ap-kpi"><div class="ap-kpi-val">14 家</div><div class="ap-kpi-lbl">四档定位全覆盖</div></div>
+      <div class="ap-kpi"><div class="ap-kpi-val">4 梯队</div><div class="ap-kpi-lbl">专线 / 家宽 / 主力 / 按量</div></div>
+      <div class="ap-kpi"><div class="ap-kpi-val">AnyTLS</div><div class="ap-kpi-lbl">新协议兼容全追踪</div></div>
+      <div class="ap-kpi"><div class="ap-kpi-val">月付优先</div><div class="ap-kpi-lbl">公开披露短板与边界</div></div>
+    </div>
+  </div>
+  <div class="ap-notice">
+    <strong>重要与资料口径说明：</strong>本文仅供合法合规的跨境学术研究、远程办公与技术开发学习参考，请遵守当地法律法规。参数与套餐参考自 <span class="exturl" data-url="aHR0cHM6Ly9qaWNoYW5nLm14c29uZy5jb20v">星梦评测（2026-12 快照）<i class="fa fa-external-link-alt"></i></span> 与公开资料，<strong>本站未对全部 14 家做独立晚高峰测速或审计</strong>；资费与线路随时可能变化，请以面板实时页面为准。<strong>链接披露：</strong>仅 <strong>TAG 机场</strong>、<strong>WgetCloud</strong> 与 <strong>CokeCloud（可乐云）</strong> 含站长邀请链接，其余 11 家均已剔除原作者推广码。
+  </div>
+  <div class="ap-quick-grid">
+    <div class="ap-quick-item">
+      <h4><span class="ap-quick-num">1</span>先定场景，再看价格</h4>
+      <p>高频办公研发优先看三网 IEPL/IPLC；重度 AI（ChatGPT/Claude/Gemini）优先看非港全解锁与纯净/家宽 IP；每月 20–40GB 轻度用户直接选按量不限时包更划算。</p>
+    </div>
+    <div class="ap-quick-item">
+      <h4><span class="ap-quick-num">2</span>警惕新协议客户端代差</h4>
+      <p>越来越多主力站转向 <strong>AnyTLS</strong> 或 <strong>VLESS</strong>，旧版客户端及安卓 V2rayNG 暂不支持 AnyTLS，下单前务必确认客户端内核已升级。</p>
+    </div>
+    <div class="ap-quick-item">
+      <h4><span class="ap-quick-num">3</span>算清倍率与重置规则</h4>
+      <p>标注 2x / 2.5x 的专线节点意味着用 1GB 扣 2–2.5GB；多数年付仍是“每月重置”而非全年共享总额，看清条款比盯着低价更重要。</p>
+    </div>
+    <div class="ap-quick-item">
+      <h4><span class="ap-quick-num">4</span>主力 + 备用双活与月付风控</h4>
+      <p>把网络当生产力时，建议配“1 家高稳专线主力 + 1 家按量不限时老站兜底”，陌生新站单次充值尽量控制在 ¥100 以内。</p>
+    </div>
+  </div>
+</div>
+
+
+<h2 id="一、30-秒场景化智能选型"><a href="#一、30-秒场景化智能选型" class="headerlink" title="一、30 秒场景化智能选型"></a>一、30 秒场景化智能选型</h2><p>按你的主力使用场景、预期月均预算与按量偏好点击下方按钮，系统会即时筛出最契合的 3 套候选方案并列出理由：</p>
+
+<div class="ap-wrap">
+  <div class="ap-advisor" id="ap-advisor">
+    <div class="ap-adv-row">
+      <div class="ap-adv-label">1. 核心使用场景</div>
+      <div class="ap-pills" data-group="useCase">
+        <button type="button" class="ap-pill is-active" data-val="business">商务办公 / 极致稳定</button>
+        <button type="button" class="ap-pill" data-val="ai">AI 工具 (ChatGPT / Claude / Gemini)</button>
+        <button type="button" class="ap-pill" data-val="media">4K 流媒体 / 家宽 / TikTok 跨区</button>
+        <button type="button" class="ap-pill" data-val="backup">轻度浏览 / 按量备用</button>
+      </div>
+    </div>
+    <div class="ap-adv-row">
+      <div class="ap-adv-label">2. 预期月均预算</div>
+      <div class="ap-pills" data-group="budget">
+        <button type="button" class="ap-pill is-active" data-val="any">不限预算</button>
+        <button type="button" class="ap-pill" data-val="low">¥20 以内 / 月</button>
+        <button type="button" class="ap-pill" data-val="mid">¥20 – ¥60 / 月</button>
+        <button type="button" class="ap-pill" data-val="high">¥60+ 旗舰级</button>
+      </div>
+    </div>
+    <div class="ap-adv-row" style="margin-bottom:0">
+      <div class="ap-adv-label">3. 计费与附加偏好</div>
+      <div class="ap-pills" data-group="extra">
+        <button type="button" class="ap-pill is-active" data-val="any">不限</button>
+        <button type="button" class="ap-pill" data-val="payg">优先含不限时 / 年包</button>
+        <button type="button" class="ap-pill" data-val="unlimited">优先不限设备数</button>
+      </div>
+    </div>
+    <div class="ap-adv-results" id="ap-adv-results"></div>
+  </div>
+</div>
+
+
+<h2 id="二、14-家服务商卡片评测与多维筛选"><a href="#二、14-家服务商卡片评测与多维筛选" class="headerlink" title="二、14 家服务商卡片评测与多维筛选"></a>二、14 家服务商卡片评测与多维筛选</h2><p>下方收录全部 14 家服务商（已按实际定位核对为：<strong>旗舰商务专线 3 家 · 全球节点与家宽 2 家 · 综合主力均衡 5 家 · 高性价比与按量 4 家</strong>）。支持按梯队切换与特性快筛，点击带虚线框的优惠码或邀请码即可一键复制。</p>
+
+<div class="ap-wrap">
+  <div class="ap-filter-box">
+    <div class="ap-tier-tabs" id="ap-tier-tabs">
+      <button type="button" class="ap-tab-btn is-active" data-tier="all">全部服务商 <span class="ap-tab-cnt">14</span></button>
+      <button type="button" class="ap-tab-btn" data-tier="flagship">旗舰商务专线 <span class="ap-tab-cnt">3</span></button>
+      <button type="button" class="ap-tab-btn" data-tier="global">全球节点与家宽 <span class="ap-tab-cnt">2</span></button>
+      <button type="button" class="ap-tab-btn" data-tier="balanced">综合主力均衡 <span class="ap-tab-cnt">5</span></button>
+      <button type="button" class="ap-tab-btn" data-tier="value">高性价比与按量 <span class="ap-tab-cnt">4</span></button>
+    </div>
+    <div class="ap-chip-row" id="ap-chip-row">
+      <button type="button" class="ap-chip-btn" data-flag="iepl">IEPL / IPLC 专线</button>
+      <button type="button" class="ap-chip-btn" data-flag="ai">AI 全解锁标称</button>
+      <button type="button" class="ap-chip-btn" data-flag="payg">含不限时 / 年包</button>
+      <button type="button" class="ap-chip-btn" data-flag="res">家宽 / 原生 IP</button>
+      <button type="button" class="ap-chip-btn" data-flag="unlim">不限设备数</button>
+      <button type="button" class="ap-chip-btn" data-flag="direct">已有站长直达入口</button>
+      <span class="ap-count-hint" id="ap-count-hint">当前显示 14 / 14 家</span>
+    </div>
+  </div>
+  <div class="ap-cards" id="ap-cards">
+    <!-- 01 TAG -->
+    <article class="ap-card is-featured" id="ap-tag" data-tier="global" data-iepl="1" data-ai="1" data-payg="1" data-res="1" data-unlim="0" data-direct="1">
+      <div class="ap-card-head">
+        <div class="ap-card-id">
+          <div class="ap-rank-badge">#01</div>
+          <div>
+            <div class="ap-title-row"><h3 class="ap-card-name">TAG 机场</h3><span class="ap-tier ap-tier-global">全球节点与家宽</span></div>
+            <div class="ap-meta-sub">2018 年运营 · 原参考榜年度综合首推 · 90+ 国家稀缺家宽</div>
+          </div>
+        </div>
+        <div class="ap-price-box"><div class="ap-price-main">¥154 / 年起</div><div class="ap-price-sub">200GB/年 · 主力约 ¥58.7/月</div></div>
+      </div>
+      <div class="ap-tagline">覆盖 90+ 国家 220+ 线路，汇聚港/台/澳/新/日/美/加/马/越等多国商宽、原生家宽与星链落地，兼顾跨区业务、AI 工具与全球冷门地区需求。</div>
+      <div class="ap-spec-grid">
+        <div class="ap-spec"><div class="ap-spec-k">线路架构</div><div class="ap-spec-v">深港 IEPL + 透传专线</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">主力协议与订阅</div><div class="ap-spec-v">Shadowsocks (FullCone UDP) · 官方端 &amp; 通用订阅</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">地区覆盖</div><div class="ap-spec-v">90+ 国家地区（含多国原生家宽 / 商宽 IP）</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">设备与审计</div><div class="ap-spec-v">最多 10 台并发 · 封锁 22 及 10000–65535 高位端口</div></div>
+      </div>
+      <div class="ap-tags">
+        <span class="ap-tag ap-tag-ok">AI：除港外全解锁</span>
+        <span class="ap-tag ap-tag-ok">流媒体：Netflix / Spotify / Disney+ / TikTok</span>
+        <span class="ap-tag">支持 200GB 共享年包</span>
+        <span class="ap-tag ap-tag-coupon" data-copy="OSTBcaDI">邀请码：OSTBcaDI（点击复制）</span>
+      </div>
+      <div class="ap-plans">
+        <div class="ap-plans-hd"><span>参考套餐结构（以面板实时为准）</span><span>4 档参考</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">特选备用年包</span><span class="ap-plan-tr">全年共用 200GB</span><span class="ap-plan-pr">¥154 / 年</span><span class="ap-plan-nt">冷门地区与家宽备用性价比极佳</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">个人 Bronze</span><span class="ap-plan-tr">250GB / 月</span><span class="ap-plan-pr">¥176 / 季</span><span class="ap-plan-nt">折合约 ¥58.7 / 月</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">个人 Silver</span><span class="ap-plan-tr">500GB / 月</span><span class="ap-plan-pr">¥109 / 月</span><span class="ap-plan-nt">高频跨区业务主力</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">Gold / 团队档</span><span class="ap-plan-tr">999GB–3TB / 月</span><span class="ap-plan-pr">¥209–¥627 / 月</span><span class="ap-plan-nt">重度流量与工作室集群</span></div>
+      </div>
+      <div class="ap-pc-grid">
+        <div class="ap-pros"><div class="ap-pc-title">主要优势</div><ul><li>2018 年运营至今，节点国家广度与老牌口碑极难替代</li><li>多国原生家宽与冷门区齐全，外贸、AI、跨区流媒体一应俱全</li><li>10 台并发宽松，¥154/年共享年包适合做高质量备用机</li></ul></div>
+        <div class="ap-cons"><div class="ap-pc-title">短板与必核对项</div><ul><li>主力季付/月付门槛偏高，且屏蔽 10000–65535 高位端口与传统邮件协议</li><li>共享住宅 IP 并非独享静态家宽，热门 IP 在高风控平台仍可能有阶段波动</li></ul></div>
+      </div>
+      <div class="ap-card-foot">
+        <span class="ap-foot-note">本站站长邀请链接 · 邀请码 <code>OSTBcaDI</code></span>
+        <div class="ap-foot-btns">
+          <span class="exturl" data-url="aHR0cHM6Ly91c2VyLnRhZ3NzMTQucHJvLyMvYXV0aC9PU1RCY2FESQ==">前往 TAG 官网注册<i class="fa fa-external-link-alt"></i></span>
+        </div>
+      </div>
+    </article>
+    <!-- 02 WgetCloud -->
+    <article class="ap-card is-featured" id="ap-wgetcloud" data-tier="flagship" data-iepl="1" data-ai="0" data-payg="0" data-res="0" data-unlim="0" data-direct="1">
+      <div class="ap-card-head">
+        <div class="ap-card-id">
+          <div class="ap-rank-badge">#02</div>
+          <div>
+            <div class="ap-title-row"><h3 class="ap-card-name">WgetCloud（原 GaCloud）</h3><span class="ap-tier ap-tier-flagship">旗舰商务专线</span></div>
+            <div class="ap-meta-sub">2021 年运营 · 香港自有机房 + 自研面板 · 分组负载隔离</div>
+          </div>
+        </div>
+        <div class="ap-price-box"><div class="ap-price-main">¥59 / 月起</div><div class="ap-price-sub">140GB / 月 · 3 设备</div></div>
+      </div>
+      <div class="ap-tagline">香港团队自建机房与自研面板，多线 BGP 入口叠加 IEPL 内网专线，采用 B/H/C 多档分组隔离，以长周期低故障率著称。</div>
+      <div class="ap-spec-grid">
+        <div class="ap-spec"><div class="ap-spec-k">线路架构</div><div class="ap-spec-v">IEPL 内网 + 多线 BGP 专线（2Gbps 带宽池）</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">主力协议与订阅</div><div class="ap-spec-v">Trojan（路由支持 SS）· 支持通用订阅</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">地区覆盖</div><div class="ap-spec-v">19 个国家与地区，59 个独立落地 IP</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">设备与审计</div><div class="ap-spec-v">严格限制 3 台设备 · 屏蔽 22 端口，保留邮件协议</div></div>
+      </div>
+      <div class="ap-tags">
+        <span class="ap-tag ap-tag-warn">AI：部分支持（仅台湾部分动态 IP）</span>
+        <span class="ap-tag ap-tag-warn">流媒体策略偏保守</span>
+        <span class="ap-tag">软路由 / 传统商务友好</span>
+        <span class="ap-tag ap-tag-coupon" data-copy="M2RHR3">邀请码：M2RHR3（点击复制）</span>
+      </div>
+      <div class="ap-plans">
+        <div class="ap-plans-hd"><span>参考套餐结构（以面板实时为准）</span><span>3 档分组</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">基础专线</span><span class="ap-plan-tr">140GB/月（年付 240G）</span><span class="ap-plan-pr">¥59–69 / 月</span><span class="ap-plan-nt">15 个核心节点</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">优质专线</span><span class="ap-plan-tr">160GB/月（年付 280G）</span><span class="ap-plan-pr">¥69–79 / 月</span><span class="ap-plan-nt">15 个优化分组节点</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">精品专线</span><span class="ap-plan-tr">180GB/月（年付 320G）</span><span class="ap-plan-pr">¥79–89 / 月</span><span class="ap-plan-nt">29 个低负载精品节点</span></div>
+      </div>
+      <div class="ap-pc-grid">
+        <div class="ap-pros"><div class="ap-pc-title">主要优势</div><ul><li>海外自建机房 + 自研面板，多年稳定运营信誉扎实</li><li>多档分组隔离有效控制并发压力，晚高峰稳健</li><li>Trojan 协议兼容性极广，且保留传统邮件协议通行</li></ul></div>
+        <div class="ap-cons"><div class="ap-pc-title">短板与必核对项</div><ul><li>月费门槛较高且严格限 3 台设备，多端家庭场景偏紧</li><li>ChatGPT 与流媒体并非强项，重度 AI 用户需另配专用节点</li></ul></div>
+      </div>
+      <div class="ap-card-foot">
+        <span class="ap-foot-note">本站站长邀请链接 · 邀请码 <code>M2RHR3</code></span>
+        <div class="ap-foot-btns">
+          <span class="exturl" data-url="aHR0cHM6Ly9pbnZpdGUud2dldGNsb3VkLmx0ZC9hdXRoL3JlZ2lzdGVyP2NvZGU9TTJSSFIz">前往 WgetCloud 官网注册<i class="fa fa-external-link-alt"></i></span>
+        </div>
+      </div>
+    </article>
+    <!-- 03 云图机场 -->
+    <article class="ap-card" id="ap-yuntu" data-tier="flagship" data-iepl="1" data-ai="1" data-payg="0" data-res="0" data-unlim="0" data-direct="0">
+      <div class="ap-card-head">
+        <div class="ap-card-id">
+          <div class="ap-rank-badge">#03</div>
+          <div>
+            <div class="ap-title-row"><h3 class="ap-card-name">云图机场</h3><span class="ap-tier ap-tier-flagship">旗舰商务专线</span></div>
+            <div class="ap-meta-sub">2025 专线新锐 · 全站 1.0x 无倍率 · ¥20 档亲民门槛</div>
+          </div>
+        </div>
+        <div class="ap-price-box"><div class="ap-price-main">¥20 / 月起</div><div class="ap-price-sub">150GB / 月 · 1.0x</div></div>
+      </div>
+      <div class="ap-tagline">聚焦低延迟专线接入，坚持全站统一 1.0x 透明计费，消除隐形高倍率流量扣费顾虑，以 ¥20/月门槛切入专线档。</div>
+      <div class="ap-spec-grid">
+        <div class="ap-spec"><div class="ap-spec-k">线路架构</div><div class="ap-spec-v">标称金融级专线接入 · 全站 1.0x 无倍率</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">主力协议与订阅</div><div class="ap-spec-v">主流通用加密协议 · 支持 Clash / 小火箭通用订阅</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">地区覆盖</div><div class="ap-spec-v">香港、台湾、日本、新加坡、美国等主流商务区</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">设备与风控</div><div class="ap-spec-v">个人多端日常适用 · 建议月付验证本地宽带</div></div>
+      </div>
+      <div class="ap-tags">
+        <span class="ap-tag ap-tag-ok">AI：全解锁标称</span>
+        <span class="ap-tag ap-tag-ok">全节点 1.0x 无倍率</span>
+        <span class="ap-tag ap-tag-coupon" data-copy="yt88">参考码：yt88（点击复制）</span>
+      </div>
+      <div class="ap-plans">
+        <div class="ap-plans-hd"><span>参考套餐结构（以面板实时为准）</span><span>1 档参考</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">标准月付档</span><span class="ap-plan-tr">150GB / 月</span><span class="ap-plan-pr">¥20 / 月起</span><span class="ap-plan-nt">全站 1.0x 透明计费，通用订阅</span></div>
+      </div>
+      <div class="ap-pc-grid">
+        <div class="ap-pros"><div class="ap-pc-title">主要优势</div><ul><li>全节点 1.0x 计费，不用担心误切高倍率专线消耗暴涨</li><li>¥20/月起步远低于传统旗舰专线，适合低成本试水专线体验</li></ul></div>
+        <div class="ap-cons"><div class="ap-pc-title">短板与必核对项</div><ul><li>相比运营 5 年以上的老站品牌沉淀较短，务必严格坚持月付</li><li>优惠码 <code>yt88</code> 存在时效性，实际折扣以结算页为准</li></ul></div>
+      </div>
+      <div class="ap-card-foot">
+        <span class="ap-foot-note">已移除原参考页推广参数</span>
+        <span class="ap-pending">官网入口待站长核验补充 <!-- TODO: 补充云图机场官方或站长邀请链接 --></span>
+      </div>
+    </article>
+    <!-- 04 BoostNet -->
+    <article class="ap-card" id="ap-boostnet" data-tier="balanced" data-iepl="1" data-ai="1" data-payg="0" data-res="0" data-unlim="0" data-direct="0">
+      <div class="ap-card-head">
+        <div class="ap-card-id">
+          <div class="ap-rank-badge">#04</div>
+          <div>
+            <div class="ap-title-row"><h3 class="ap-card-name">BoostNet</h3><span class="ap-tier ap-tier-balanced">综合主力均衡</span></div>
+            <div class="ap-meta-sub">2024 年运营 · 三网 IEPL + AnyTLS · 晚高峰与 AI 全能均衡</div>
+          </div>
+        </div>
+        <div class="ap-price-box"><div class="ap-price-main">¥260 / 半年</div><div class="ap-price-sub">200GB/月 · 折合 ¥43.3/月</div></div>
+      </div>
+      <div class="ap-tagline">三网直连 IEPL 叠加透传专线与 AnyTLS 新协议，定位低调克制、不过度超售，适合电信/联通/移动三网主力办公与 AI 使用。</div>
+      <div class="ap-spec-grid">
+        <div class="ap-spec"><div class="ap-spec-k">线路架构</div><div class="ap-spec-v">三网 IEPL + 透传专线</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">主力协议与订阅</div><div class="ap-spec-v">AnyTLS · 官方端 + 新版通用订阅</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">地区覆盖</div><div class="ap-spec-v">港、台、新、日、美（30+ 精选节点）</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">设备与审计</div><div class="ap-spec-v">软性限制 5 个同时在线 IP · 屏蔽 22 端口及邮件协议</div></div>
+      </div>
+      <div class="ap-tags">
+        <span class="ap-tag ap-tag-ok">AI：全解锁标称</span>
+        <span class="ap-tag ap-tag-ok">Netflix / Disney+ 基本全线解锁</span>
+        <span class="ap-tag ap-tag-warn">需支持 AnyTLS 的新版客户端</span>
+      </div>
+      <div class="ap-plans">
+        <div class="ap-plans-hd"><span>参考套餐结构（以面板实时为准）</span><span>4 档参考</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">轻量备用年付</span><span class="ap-plan-tr">20GB / 月</span><span class="ap-plan-pr">¥200 / 年</span><span class="ap-plan-nt">低频 AI 办公备用</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">标准主力档</span><span class="ap-plan-tr">200GB / 月</span><span class="ap-plan-pr">¥260/半年 · ¥500/年</span><span class="ap-plan-nt">折合约 ¥43.3 / 月</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">进阶大流量</span><span class="ap-plan-tr">400GB / 月</span><span class="ap-plan-pr">¥220/季 · ¥420/半年</span><span class="ap-plan-nt">高频研发与 4K 观影</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">旗舰 / 团队档</span><span class="ap-plan-tr">1TB–1.5TB / 月</span><span class="ap-plan-pr">¥129–¥388 / 月</span><span class="ap-plan-nt">支持单月大流量</span></div>
+      </div>
+      <div class="ap-pc-grid">
+        <div class="ap-pros"><div class="ap-pc-title">主要优势</div><ul><li>三网 IEPL 规避跨网掉速，电信/联通/移动宽带体验均衡</li><li>用户体量控制克制，晚高峰并发表现长期稳健</li></ul></div>
+        <div class="ap-cons"><div class="ap-pc-title">短板与必核对项</div><ul><li>200GB 常规主力档从半年付起售，缺乏极低门槛的单月体验包</li><li>仅覆盖五大核心区（无冷门国与家宽）；安卓端须用 FlClash 等支持 AnyTLS 的客户端</li></ul></div>
+      </div>
+      <div class="ap-card-foot">
+        <span class="ap-foot-note">已移除原参考页推广参数</span>
+        <span class="ap-pending">官网入口待站长核验补充 <!-- TODO: 补充 BoostNet 官方或站长邀请链接 --></span>
+      </div>
+    </article>
+    <!-- 05 悠兔 -->
+    <article class="ap-card" id="ap-youtu" data-tier="balanced" data-iepl="1" data-ai="1" data-payg="1" data-res="0" data-unlim="0" data-direct="0">
+      <div class="ap-card-head">
+        <div class="ap-card-id">
+          <div class="ap-rank-badge">#05</div>
+          <div>
+            <div class="ap-title-row"><h3 class="ap-card-name">悠兔机场（Youtu）</h3><span class="ap-tier ap-tier-balanced">综合主力均衡</span></div>
+            <div class="ap-meta-sub">2022 年运营 · 多入口负载均衡 · 动态倍率省流容灾</div>
+          </div>
+        </div>
+        <div class="ap-price-box"><div class="ap-price-main">¥199 / 年起</div><div class="ap-price-sub">200GB/年 · 主力约 ¥35/月</div></div>
+      </div>
+      <div class="ap-tagline">多入口负载均衡架构，融合三网 IEPL 专线与低倍率隧道中转：日常浏览刷低倍率省流，重要会议与晚高峰切专线保流畅。</div>
+      <div class="ap-spec-grid">
+        <div class="ap-spec"><div class="ap-spec-k">线路架构</div><div class="ap-spec-v">三网 IEPL + 透传 + 移动隧道（多入口容灾）</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">主力协议与订阅</div><div class="ap-spec-v">AnyTLS · 官方端 + 通用订阅</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">地区覆盖</div><div class="ap-spec-v">港、台、新、日、美（35+ 节点）</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">设备与倍率</div><div class="ap-spec-v">软限 5 IP · 动态倍率（专线约 2.5x）· 季94/半年9/年85折</div></div>
+      </div>
+      <div class="ap-tags">
+        <span class="ap-tag ap-tag-ok">AI：ChatGPT 基本全解锁</span>
+        <span class="ap-tag">含 ¥199/年 200G 共享年包</span>
+        <span class="ap-tag ap-tag-warn">专线约 2.5x 倍率</span>
+      </div>
+      <div class="ap-plans">
+        <div class="ap-plans-hd"><span>参考套餐结构（以面板实时为准）</span><span>4 档参考</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">轻量年包</span><span class="ap-plan-tr">全年共用 200GB</span><span class="ap-plan-pr">¥199 / 年</span><span class="ap-plan-nt">多入口高冗余备用</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">标准主力</span><span class="ap-plan-tr">150GB / 月</span><span class="ap-plan-pr">¥210/半年 · ¥400/年</span><span class="ap-plan-nt">折合 ¥35 / 月</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">高级 / 旗舰</span><span class="ap-plan-tr">300GB–500GB / 月</span><span class="ap-plan-pr">¥170–¥220 / 季</span><span class="ap-plan-nt">中重度办公与影音</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">大流量 / 团队</span><span class="ap-plan-tr">1TB–1.5TB / 月</span><span class="ap-plan-pr">¥119–¥366 / 月</span><span class="ap-plan-nt">大吞吐按月灵活档</span></div>
+      </div>
+      <div class="ap-pc-grid">
+        <div class="ap-pros"><div class="ap-pc-title">主要优势</div><ul><li>多入口容灾架构，单点入口波动时整体仍可平滑在线</li><li>动态倍率兼顾低耗日常与高峰专线；2022 年运营至今较稳健</li></ul></div>
+        <div class="ap-cons"><div class="ap-pc-title">短板与必核对项</div><ul><li>专线高速节点约 2.5x 倍率，下载大文件前必须手动切低倍率</li><li>流量提前耗尽直接续费不会自动清零，需按规则手动付费重置</li></ul></div>
+      </div>
+      <div class="ap-card-foot">
+        <span class="ap-foot-note">无需输码，周期付自动折扣 · 已移除原参考页推广参数</span>
+        <span class="ap-pending">官网入口待站长核验补充 <!-- TODO: 补充悠兔机场官方或站长邀请链接 --></span>
+      </div>
+    </article>
+    <!-- 06 极速Cloud -->
+    <article class="ap-card" id="ap-jisucloud" data-tier="global" data-iepl="0" data-ai="1" data-payg="0" data-res="1" data-unlim="0" data-direct="0">
+      <div class="ap-card-head">
+        <div class="ap-card-id">
+          <div class="ap-rank-badge">#06</div>
+          <div>
+            <div class="ap-title-row"><h3 class="ap-card-name">极速Cloud</h3><span class="ap-tier ap-tier-global">全球节点与家宽</span></div>
+            <div class="ap-meta-sub">2024 · 三网 CN2 GIA 精品优化 · 28+ 地区 TikTok 原生</div>
+          </div>
+        </div>
+        <div class="ap-price-box"><div class="ap-price-main">¥30 / 月起</div><div class="ap-price-sub">CN2 GIA 精品月付</div></div>
+      </div>
+      <div class="ap-tagline">三网 CN2 GIA 精品优化路由叠加轻量化 VLESS 协议，覆盖 28+ 国家地区，重点适配 TikTok 跨区原生环境与高带宽吞吐。</div>
+      <div class="ap-spec-grid">
+        <div class="ap-spec"><div class="ap-spec-k">线路架构</div><div class="ap-spec-v">三网 CN2 GIA 精品优化公网路由</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">主力协议与订阅</div><div class="ap-spec-v">VLESS · 支持通用订阅</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">地区覆盖</div><div class="ap-spec-v">28+ 国家与地区</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">设备与适用</div><div class="ap-spec-v">个人常规多端适用 · 短视频出海与社媒友好</div></div>
+      </div>
+      <div class="ap-tags">
+        <span class="ap-tag ap-tag-ok">AI：ChatGPT 全解锁标称</span>
+        <span class="ap-tag ap-tag-ok">TikTok 原生 / Netflix 解锁</span>
+        <span class="ap-tag">28+ 地区覆盖</span>
+      </div>
+      <div class="ap-plans">
+        <div class="ap-plans-hd"><span>参考套餐结构（以面板实时为准）</span><span>以面板细目为准</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">CN2 GIA 精品月付</span><span class="ap-plan-tr">标准月度精品流量</span><span class="ap-plan-pr">¥30 / 月起</span><span class="ap-plan-nt">覆盖 28+ 地区与 TikTok 原生</span></div>
+      </div>
+      <div class="ap-pc-grid">
+        <div class="ap-pros"><div class="ap-pc-title">主要优势</div><ul><li>28+ 地区覆盖远超常见五区机场，TikTok 跨区适配度高</li><li>VLESS 协议加密损耗低，三网 CN2 GIA 常规晚高峰带宽充裕</li></ul></div>
+        <div class="ap-cons"><div class="ap-pc-title">短板与必核对项</div><ul><li>本质为高端公网精品路由而非物理内网 IEPL，极端骨干网波动期抗压略弱于内网专线</li><li>参考快照未披露各档流量明细，下单前须在面板核对月流量与并发数</li></ul></div>
+      </div>
+      <div class="ap-card-foot">
+        <span class="ap-foot-note">已移除原参考页推广参数</span>
+        <span class="ap-pending">官网入口待站长核验补充 <!-- TODO: 补充极速Cloud 官方或站长邀请链接 --></span>
+      </div>
+    </article>
+    <!-- 07 星岛梦 -->
+    <article class="ap-card" id="ap-xingdaomeng" data-tier="balanced" data-iepl="1" data-ai="1" data-payg="1" data-res="1" data-unlim="1" data-direct="0">
+      <div class="ap-card-head">
+        <div class="ap-card-id">
+          <div class="ap-rank-badge">#07</div>
+          <div>
+            <div class="ap-title-row"><h3 class="ap-card-name">星岛梦</h3><span class="ap-tier ap-tier-balanced">综合主力均衡</span></div>
+            <div class="ap-meta-sub">全 IPLC/IEPL 专线 · 全节点 1.0x · 不限设备数 · 含永久包</div>
+          </div>
+        </div>
+        <div class="ap-price-box"><div class="ap-price-main">¥25 / 月</div><div class="ap-price-sub">年包 ¥96 · 150GB/月</div></div>
+      </div>
+      <div class="ap-tagline">全系 IPLC/IEPL 专线配原生 IP，全节点 1.0x 无倍率且完全不限制设备并发数，套餐覆盖从 ¥96 年付小包到 3 档永久不限时包。</div>
+      <div class="ap-spec-grid">
+        <div class="ap-spec"><div class="ap-spec-k">线路架构</div><div class="ap-spec-v">全 IPLC / IEPL 国际专线 · 全节点 1.0x</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">主力协议与订阅</div><div class="ap-spec-v">主流通用加密协议 · 支持通用订阅</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">地区覆盖</div><div class="ap-spec-v">港/台/日/新/美/韩/英/法/德/土/阿/巴等 15+ 地区</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">设备与规则</div><div class="ap-spec-v">不限制同时在线设备数量 · 永久包支持 9 折手动重置</div></div>
+      </div>
+      <div class="ap-tags">
+        <span class="ap-tag ap-tag-ok">不限设备并发</span>
+        <span class="ap-tag ap-tag-ok">全节点 1x 倍率</span>
+        <span class="ap-tag ap-tag-ok">AI / 流媒体原生解锁</span>
+        <span class="ap-tag ap-tag-coupon" data-copy="2happy80">年付8折：2happy80</span>
+        <span class="ap-tag ap-tag-coupon" data-copy="2happy85">月/季85折：2happy85</span>
+      </div>
+      <div class="ap-plans">
+        <div class="ap-plans-hd"><span>参考套餐结构（以面板实时为准）</span><span>4 档形态</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">贴心小包（年付）</span><span class="ap-plan-tr">60GB / 月</span><span class="ap-plan-pr">¥96 / 年</span><span class="ap-plan-nt">折合 ¥8/月 · 不限设备</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">超量 150G</span><span class="ap-plan-tr">150GB / 月</span><span class="ap-plan-pr">¥25 / 月</span><span class="ap-plan-nt">全 IEPL 专线 · 1x 倍率</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">进阶 / 闪光档</span><span class="ap-plan-tr">300GB–500GB / 月</span><span class="ap-plan-pr">¥50–¥70 / 月</span><span class="ap-plan-nt">高频办公与 4K 观影</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">永久不限时包</span><span class="ap-plan-tr">100G / 300G / 1TB</span><span class="ap-plan-pr">¥100 / ¥300 / ¥600</span><span class="ap-plan-nt">一次性购买不过期</span></div>
+      </div>
+      <div class="ap-pc-grid">
+        <div class="ap-pros"><div class="ap-pc-title">主要优势</div><ul><li>全专线 + 1x 倍率 + 不限设备 + 15+ 地区，多终端共享极省心</li><li>套餐形态极完整，叠加优惠码后主力与备用性价比都很突出</li></ul></div>
+        <div class="ap-cons"><div class="ap-pc-title">短板与必核对项</div><ul><li>月付原价 ¥25 略高于入门中转站，建议先用 85 折码单月实测晚高峰</li><li>高额永久不限时包（¥300–¥600）仍应量力而行，避免一次囤过多</li></ul></div>
+      </div>
+      <div class="ap-card-foot">
+        <span class="ap-foot-note">参考码点击可复制（以结算页为准）· 已移除原参考页推广参数</span>
+        <span class="ap-pending">官网入口待站长核验补充 <!-- TODO: 补充星岛梦官方或站长邀请链接 --></span>
+      </div>
+    </article>
+    <!-- 08 U1S1 -->
+    <article class="ap-card" id="ap-u1s1" data-tier="balanced" data-iepl="1" data-ai="1" data-payg="1" data-res="0" data-unlim="1" data-direct="0">
+      <div class="ap-card-head">
+        <div class="ap-card-id">
+          <div class="ap-rank-badge">#08</div>
+          <div>
+            <div class="ap-title-row"><h3 class="ap-card-name">U1S1（有一说一）</h3><span class="ap-tier ap-tier-balanced">综合主力均衡</span></div>
+            <div class="ap-meta-sub">BGP 三网优化 + IEPL · VLESS 协议不限设备 · 含 288GB 不限时包</div>
+          </div>
+        </div>
+        <div class="ap-price-box"><div class="ap-price-main">¥20–24.5 / 月</div><div class="ap-price-sub">120–150GB/月 · 不限设备</div></div>
+      </div>
+      <div class="ap-tagline">BGP 三网优化叠加 IEPL 专线出口，主力套餐采用轻量 VLESS 协议且不限速、不限设备，覆盖年付小包、常规月付与 288GB 不限时包。</div>
+      <div class="ap-spec-grid">
+        <div class="ap-spec"><div class="ap-spec-k">线路架构</div><div class="ap-spec-v">BGP 三网优化 + IEPL 专线（标称 2000Mbps 池）</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">主力协议与订阅</div><div class="ap-spec-v">VLESS（¥96 年付小包为 SS）· 通用订阅</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">地区覆盖</div><div class="ap-spec-v">主流亚太及欧美核心商务节点</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">设备与规则</div><div class="ap-spec-v">不限制设备数 · 新人码 U1S1 享 85 折（年包除外）</div></div>
+      </div>
+      <div class="ap-tags">
+        <span class="ap-tag ap-tag-ok">不限设备 / 不限速</span>
+        <span class="ap-tag ap-tag-ok">ChatGPT / Claude / Midjourney 解锁标称</span>
+        <span class="ap-tag ap-tag-coupon" data-copy="U1S1">新人85折码：U1S1</span>
+      </div>
+      <div class="ap-plans">
+        <div class="ap-plans-hd"><span>参考套餐结构（以面板实时为准）</span><span>4 档参考</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">就是好用包（年付）</span><span class="ap-plan-tr">60GB / 月</span><span class="ap-plan-pr">¥96 / 年</span><span class="ap-plan-nt">SS 协议 · 不参与新人码</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">普通人真够了包</span><span class="ap-plan-tr">120–150GB / 月</span><span class="ap-plan-pr">¥20–24.5 / 月</span><span class="ap-plan-nt">VLESS · 不限设备</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">你以为用不到包</span><span class="ap-plan-tr">300GB / 月</span><span class="ap-plan-pr">¥36.5 / 月</span><span class="ap-plan-nt">高频会议与多终端</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">不限时流量包</span><span class="ap-plan-tr">288GB 不过期</span><span class="ap-plan-pr">¥168 一次性</span><span class="ap-plan-nt">低频高质备用方案</span></div>
+      </div>
+      <div class="ap-pc-grid">
+        <div class="ap-pros"><div class="ap-pc-title">主要优势</div><ul><li>BGP 三网 + IEPL 专线、不限设备且兼容主流 VLESS 客户端</li><li>明确针对主流 AI（ChatGPT / Claude / Midjourney）与流媒体优化</li></ul></div>
+        <div class="ap-cons"><div class="ap-pc-title">短板与必核对项</div><ul><li>¥96 年付小包仅限 SS 协议且不享新人 85 折，看重 VLESS 体验建议直接选常规月付</li></ul></div>
+      </div>
+      <div class="ap-card-foot">
+        <span class="ap-foot-note">已移除原参考页推广参数</span>
+        <span class="ap-pending">官网入口待站长核验补充 <!-- TODO: 补充 U1S1 官方或站长邀请链接 --></span>
+      </div>
+    </article>
+    <!-- 09 跨界云 -->
+    <article class="ap-card" id="ap-kuajieyun" data-tier="balanced" data-iepl="1" data-ai="1" data-payg="0" data-res="0" data-unlim="0" data-direct="0">
+      <div class="ap-card-head">
+        <div class="ap-card-id">
+          <div class="ap-rank-badge">#09</div>
+          <div>
+            <div class="ap-title-row"><h3 class="ap-card-name">跨界云</h3><span class="ap-tier ap-tier-balanced">综合主力均衡</span></div>
+            <div class="ap-meta-sub">2026 大流量性价比 · VLESS 协议 · 老用户同享 8 折码</div>
+          </div>
+        </div>
+        <div class="ap-price-box"><div class="ap-price-main">¥20 / 月</div><div class="ap-price-sub">用码约 ¥16 · 330G 仅 ¥40</div></div>
+      </div>
+      <div class="ap-tagline">VLESS 通用订阅，中大流量档单价优势极强（330GB 仅 ¥40/月，1.8TB 折合 ¥0.07/GB），叠加 8 折码且覆盖重置包。</div>
+      <div class="ap-spec-grid">
+        <div class="ap-spec"><div class="ap-spec-k">线路架构</div><div class="ap-spec-v">优化专线架构（亚太港日新表现突出）</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">主力协议与订阅</div><div class="ap-spec-v">VLESS · 全面兼容 Clash / 小火箭 / v2rayN</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">地区覆盖</div><div class="ap-spec-v">香港、日本、新加坡、美国等主流节点</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">优惠规则</div><div class="ap-spec-v">kuajie 覆盖 4 档常规套餐及重置包 8 折（年包除外）</div></div>
+      </div>
+      <div class="ap-tags">
+        <span class="ap-tag ap-tag-ok">大流量单价低至 ¥0.07/GB</span>
+        <span class="ap-tag">AI / 流媒体可用</span>
+        <span class="ap-tag ap-tag-coupon" data-copy="kuajie">8折码：kuajie（点击复制）</span>
+      </div>
+      <div class="ap-plans">
+        <div class="ap-plans-hd"><span>参考套餐结构（以面板实时为准）</span><span>4 档参考</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">跨界年付版</span><span class="ap-plan-tr">60GB / 月</span><span class="ap-plan-pr">¥96 / 年</span><span class="ap-plan-nt">折合 ¥8/月（不用码）</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">轻云 Lite</span><span class="ap-plan-tr">120GB / 月</span><span class="ap-plan-pr">¥20 / 月</span><span class="ap-plan-nt">8 折后约 ¥16 / 月</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">跃云 Leap</span><span class="ap-plan-tr">330GB / 月</span><span class="ap-plan-pr">¥40 / 月</span><span class="ap-plan-nt">8 折后约 ¥32/月，中档极划算</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">凌云 / 无界</span><span class="ap-plan-tr">830GB–1.8TB / 月</span><span class="ap-plan-pr">¥90–¥130 / 月</span><span class="ap-plan-nt">重度下载 / 多设备影音</span></div>
+      </div>
+      <div class="ap-pc-grid">
+        <div class="ap-pros"><div class="ap-pc-title">主要优势</div><ul><li>330GB 至 1.8TB 中大流量月付单价在同级中非常有竞争力</li><li>8 折码新老用户和重置包均可使用，长期使用成本更可控</li></ul></div>
+        <div class="ap-cons"><div class="ap-pc-title">短板与必核对项</div><ul><li>上线时间较短且暂无不限时包，首次请务必按单月实测</li><li>美国节点均速明显弱于港/日/新节点，主连美区业务者需先测试</li></ul></div>
+      </div>
+      <div class="ap-card-foot">
+        <span class="ap-foot-note">已移除原参考页推广参数</span>
+        <span class="ap-pending">官网入口待站长核验补充 <!-- TODO: 补充跨界云官方或站长邀请链接 --></span>
+      </div>
+    </article>
+    <!-- 10 CokeCloud -->
+    <article class="ap-card is-featured" id="ap-cokecloud" data-tier="value" data-iepl="1" data-ai="1" data-payg="0" data-res="0" data-unlim="1" data-direct="1">
+      <div class="ap-card-head">
+        <div class="ap-card-id">
+          <div class="ap-rank-badge">#10</div>
+          <div>
+            <div class="ap-title-row"><h3 class="ap-card-name">CokeCloud（可乐云）</h3><span class="ap-tier ap-tier-value">高性价比与按量</span></div>
+            <div class="ap-meta-sub">2022 运营 · 中转 / IEPL 专线清晰双轨 · 站内实测记录款</div>
+          </div>
+        </div>
+        <div class="ap-price-box"><div class="ap-price-main">¥14.9 / 月起</div><div class="ap-price-sub">中转 300GB · 专线 ¥24.9</div></div>
+      </div>
+      <div class="ap-tagline">把“高性价比中转线（300GB 仅 ¥14.9/月）”和“不限速不限设备 IEPL 专线（¥24.9/月起）”拆成清晰双轨，兼顾刷剧省钱与按需升级。</div>
+      <div class="ap-spec-grid">
+        <div class="ap-spec"><div class="ap-spec-k">线路架构</div><div class="ap-spec-v">中转线 / IEPL 专线双轨可选</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">主力协议与订阅</div><div class="ap-spec-v">主流通用订阅协议</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">地区覆盖</div><div class="ap-spec-v">全球主流亚太及欧美节点</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">设备与规则</div><div class="ap-spec-v">中转限 5 设备 / 专线不限设备不限速 · 换同名续费</div></div>
+      </div>
+      <div class="ap-tags">
+        <span class="ap-tag ap-tag-ok">300GB 仅约 ¥0.05/GB</span>
+        <span class="ap-tag ap-tag-ok">专线档不限设备</span>
+        <span class="ap-tag">支持 4K 视频与 AI 日常使用</span>
+        <span class="ap-tag ap-tag-coupon" data-copy="xiko3tCf">邀请码：xiko3tCf（点击复制）</span>
+      </div>
+      <div class="ap-plans">
+        <div class="ap-plans-hd"><span>参考套餐结构（旧截图与实时面板可能不同，以登录后为准）</span><span>双轨 4 档</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">一顿早餐（中转）</span><span class="ap-plan-tr">300GB / 月</span><span class="ap-plan-pr">¥14.9/月 · ¥43.9/季</span><span class="ap-plan-nt">约 ¥0.05/GB · 限 5 设备</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">一杯奶茶（中转）</span><span class="ap-plan-tr">300GB / 月</span><span class="ap-plan-pr">¥38.9/季 · ¥145.9/年</span><span class="ap-plan-nt">中转单价最低</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">一顿午餐（专线）</span><span class="ap-plan-tr">200GB / 月</span><span class="ap-plan-pr">¥24.9/月 · ¥72.9/季</span><span class="ap-plan-nt">专线不限速、不限设备</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">音乐会票（专线）</span><span class="ap-plan-tr">500GB / 月</span><span class="ap-plan-pr">¥45.9/月 · ¥134.9/季</span><span class="ap-plan-nt">大流量专线主力</span></div>
+      </div>
+      <div class="ap-pc-grid">
+        <div class="ap-pros"><div class="ap-pc-title">主要优势</div><ul><li>中转档 300GB 月付门槛极低，看视频/查资料性价比突出</li><li>独立品牌运维透明，需要更高稳定度时可直接切专线档且不限设备</li></ul></div>
+        <div class="ap-cons"><div class="ap-pc-title">短板与必核对项</div><ul><li>更换不同名称套餐会直接覆盖原套餐剩余流量，续费务必核对同名</li><li>年付折扣仅 5%–8%，按月付或季付就是最优解，不必押全年</li></ul></div>
+      </div>
+      <div class="ap-card-foot">
+        <span class="ap-foot-note">本站站长邀请链接 · 历史旧文 2025 价不代表现行报价</span>
+        <div class="ap-foot-btns">
+          <a class="ap-cta-sub" href="/post/CokeCloud/">查看站内使用记录</a>
+          <span class="exturl" data-url="aHR0cHM6Ly9rZWxlYi5paDAwNC5jb20vIy9yZWdpc3Rlcj9jb2RlPXhpa28zdENm">前往 CokeCloud 注册<i class="fa fa-external-link-alt"></i></span>
+        </div>
+      </div>
+    </article>
+    <!-- 11 鲲鹏加速 -->
+    <article class="ap-card" id="ap-kunpeng" data-tier="value" data-iepl="0" data-ai="1" data-payg="0" data-res="0" data-unlim="0" data-direct="0">
+      <div class="ap-card-head">
+        <div class="ap-card-id">
+          <div class="ap-rank-badge">#11</div>
+          <div>
+            <div class="ap-title-row"><h3 class="ap-card-name">鲲鹏加速</h3><span class="ap-tier ap-tier-value">高性价比与按量</span></div>
+            <div class="ap-meta-sub">2025 · ¥1 晚高峰先测后买 · ¥12/月 99GB 全站 1.0x</div>
+          </div>
+        </div>
+        <div class="ap-price-box"><div class="ap-price-main">¥12 / 月</div><div class="ap-price-sub">¥1 试用 · 99GB 1.0x</div></div>
+      </div>
+      <div class="ap-tagline">提供 ¥1 极低门槛试用包先在本地宽带晚高峰验货，正式月付仅 ¥12 含 99GB 且全站 1.0x 倍率，学生党与轻办公友好。</div>
+      <div class="ap-spec-grid">
+        <div class="ap-spec"><div class="ap-spec-k">线路架构</div><div class="ap-spec-v">高速优化中转 · 全站 1.0x 无倍率</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">主力协议与订阅</div><div class="ap-spec-v">主流通用订阅</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">地区覆盖</div><div class="ap-spec-v">亚太及北美主力常用节点</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">试错机制</div><div class="ap-spec-v">先购 ¥1 体验包在 20:00–23:00 实测再转月付</div></div>
+      </div>
+      <div class="ap-tags">
+        <span class="ap-tag ap-tag-ok">¥1 零压力验货</span>
+        <span class="ap-tag">ChatGPT / Netflix 日常解锁</span>
+        <span class="ap-tag ap-tag-coupon" data-copy="kp2026">参考码：kp2026</span>
+      </div>
+      <div class="ap-plans">
+        <div class="ap-plans-hd"><span>参考套餐结构（以面板实时为准）</span><span>2 档参考</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">1 元体验包</span><span class="ap-plan-tr">本地实测流量</span><span class="ap-plan-pr">¥1 试用</span><span class="ap-plan-nt">验证订阅导入与晚高峰速度</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">标准月付档</span><span class="ap-plan-tr">99GB / 月</span><span class="ap-plan-pr">¥12 / 月</span><span class="ap-plan-nt">全站 1.0x 倍率透明扣费</span></div>
+      </div>
+      <div class="ap-pc-grid">
+        <div class="ap-pros"><div class="ap-pc-title">主要优势</div><ul><li>¥1 即可真实测试本地宽带晚高峰表现，告别盲买踩坑</li><li>¥12/月 99GB 全站 1x，入门长期开销极低</li></ul></div>
+        <div class="ap-cons"><div class="ap-pc-title">短板与必核对项</div><ul><li>低价位中转新站，务必严格只走月付，切忌一次性预付长年费</li></ul></div>
+      </div>
+      <div class="ap-card-foot">
+        <span class="ap-foot-note">已移除原参考页推广参数</span>
+        <span class="ap-pending">官网入口待站长核验补充 <!-- TODO: 补充鲲鹏加速官方或站长邀请链接 --></span>
+      </div>
+    </article>
+    <!-- 12 山水云 -->
+    <article class="ap-card" id="ap-shanshuiyun" data-tier="value" data-iepl="0" data-ai="1" data-payg="1" data-res="0" data-unlim="0" data-direct="0">
+      <div class="ap-card-head">
+        <div class="ap-card-id">
+          <div class="ap-rank-badge">#12</div>
+          <div>
+            <div class="ap-title-row"><h3 class="ap-card-name">山水云</h3><span class="ap-tier ap-tier-value">高性价比与按量</span></div>
+            <div class="ap-meta-sub">2023 年运营（约 3 年）· 月付 + 365 天福利包 + 永久包齐全</div>
+          </div>
+        </div>
+        <div class="ap-price-box"><div class="ap-price-main">¥12–14.99 / 月</div><div class="ap-price-sub">8 折约 ¥9.6 起 · 含 365 天包</div></div>
+      </div>
+      <div class="ap-tagline">运营约 3 年的实用型口碑站，中转+直连多协议架构，琴棋书画月付与 365 天福利包/永久不限时包齐全，叠加 8 折码门槛极低。</div>
+      <div class="ap-spec-grid">
+        <div class="ap-spec"><div class="ap-spec-k">线路架构</div><div class="ap-spec-v">中转 + 优化直连</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">主力协议与订阅</div><div class="ap-spec-v">主流通用订阅协议 · 24 小时客服响应</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">地区覆盖</div><div class="ap-spec-v">港、台、日、新、美等主流常用地区</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">设备与规则</div><div class="ap-spec-v">按档位支持 3–10 台设备 · 不限时包重复买不叠加</div></div>
+      </div>
+      <div class="ap-tags">
+        <span class="ap-tag ap-tag-ok">AI / TikTok / Netflix 解锁标称</span>
+        <span class="ap-tag">含 365 天福利包与永久包</span>
+        <span class="ap-tag ap-tag-coupon" data-copy="2026888">8折码：2026888（点击复制）</span>
+      </div>
+      <div class="ap-plans">
+        <div class="ap-plans-hd"><span>参考套餐结构（以面板实时为准）</span><span>4 档形态</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">琴（月付）</span><span class="ap-plan-tr">100GB / 月</span><span class="ap-plan-pr">¥12–14.99 / 月</span><span class="ap-plan-nt">8 折约 ¥9.6 起 · 3 设备</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">棋 / 书（月付）</span><span class="ap-plan-tr">200G–500G / 月</span><span class="ap-plan-pr">¥25–¥50 / 月</span><span class="ap-plan-nt">5–8 台设备同时在线</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">365 天福利包</span><span class="ap-plan-tr">128G–256G / 年</span><span class="ap-plan-pr">¥19.9–¥39.9</span><span class="ap-plan-nt">轻度备用高性价比</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">梅兰 / 竹菊</span><span class="ap-plan-tr">100G / 300G 永久</span><span class="ap-plan-pr">¥99 / ¥222</span><span class="ap-plan-nt">一次性永久有效 · 5 设备</span></div>
+      </div>
+      <div class="ap-pc-grid">
+        <div class="ap-pros"><div class="ap-pc-title">主要优势</div><ul><li>3 年运营记录，兼顾超低门槛月付、年度小包与永久不限时包</li><li>8 折码后试错和灾备成本极低，适合作为低成本日常主力或备用</li></ul></div>
+        <div class="ap-cons"><div class="ap-pc-title">短板与必核对项</div><ul><li>中转+直连定位，极端晚高峰低延迟一致性弱于高端 IEPL 物理专线</li><li>不限时包重复购买不叠加，务必用完后再买</li></ul></div>
+      </div>
+      <div class="ap-card-foot">
+        <span class="ap-foot-note">已移除原参考页推广参数</span>
+        <span class="ap-pending">官网入口待站长核验补充 <!-- TODO: 补充山水云官方或站长邀请链接 --></span>
+      </div>
+    </article>
+    <!-- 13 魔戒机场 -->
+    <article class="ap-card" id="ap-mojie" data-tier="value" data-iepl="0" data-ai="0" data-payg="1" data-res="0" data-unlim="1" data-direct="0">
+      <div class="ap-card-head">
+        <div class="ap-card-id">
+          <div class="ap-rank-badge">#13</div>
+          <div>
+            <div class="ap-title-row"><h3 class="ap-card-name">魔戒机场</h3><span class="ap-tier ap-tier-value">高性价比与按量</span></div>
+            <div class="ap-meta-sub">2020 年运营（6 年老站）· 现象级按量不限时备用标杆</div>
+          </div>
+        </div>
+        <div class="ap-price-box"><div class="ap-price-main">¥19.9 / 130GB</div><div class="ap-price-sub">永不过期 · ¥1/1GB 验证</div></div>
+      </div>
+      <div class="ap-tagline">稳定运营约 6 年的国民级不限时按量备用站：¥19.9 买 130GB 永不过期、无倍率、不限设备、不限速，做第二套灾备几乎无决策压力。</div>
+      <div class="ap-spec-grid">
+        <div class="ap-spec"><div class="ap-spec-k">线路架构</div><div class="ap-spec-v">公网中转优化 · 全站 1.0x 无倍率</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">主力协议与订阅</div><div class="ap-spec-v">主流通用订阅协议</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">地区覆盖</div><div class="ap-spec-v">多国常用节点（约 40+ 动态维护节点）</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">设备与规则</div><div class="ap-spec-v">不限设备、不限速、永不过期 · 支持 ¥1/1GB 验货</div></div>
+      </div>
+      <div class="ap-tags">
+        <span class="ap-tag ap-tag-ok">6 年按量老站</span>
+        <span class="ap-tag ap-tag-ok">不限设备 / 永不过期</span>
+        <span class="ap-tag ap-tag-warn">AI 基础可用 · 定位备用兜底</span>
+      </div>
+      <div class="ap-plans">
+        <div class="ap-plans-hd"><span>参考套餐结构（以面板实时为准）</span><span>2 档核心</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">1 元验证包</span><span class="ap-plan-tr">1GB 不限时</span><span class="ap-plan-pr">¥1 一次性</span><span class="ap-plan-nt">零成本测试订阅与连通性</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">经典不限时包</span><span class="ap-plan-tr">130GB 不限时</span><span class="ap-plan-pr">¥19.9 一次性</span><span class="ap-plan-nt">用完为止，无月底清空焦虑</span></div>
+      </div>
+      <div class="ap-pc-grid">
+        <div class="ap-pros"><div class="ap-pc-title">主要优势</div><ul><li>运营约 6 年的按量老站，作为主力之外的“第二套灾备”极省心</li><li>无倍率、不限设备、永不过期，轻度用户一包能用大半年</li></ul></div>
+        <div class="ap-cons"><div class="ap-pc-title">短板与必核对项</div><ul><li>公网中转偶发节点离线或入口调整，不适合作为高频商务唯一主力</li><li>按量包虽不限时，仍建议按需小额购买、勿一次囤超大包</li></ul></div>
+      </div>
+      <div class="ap-card-foot">
+        <span class="ap-foot-note">已移除原参考页推广参数</span>
+        <span class="ap-pending">官网入口待站长核验补充 <!-- TODO: 补充魔戒机场官方或站长邀请链接 --></span>
+      </div>
+    </article>
+    <!-- 14 Nexitally -->
+    <article class="ap-card" id="ap-nexitally" data-tier="flagship" data-iepl="1" data-ai="1" data-payg="0" data-res="0" data-unlim="0" data-direct="0">
+      <div class="ap-card-head">
+        <div class="ap-card-id">
+          <div class="ap-rank-badge">#14</div>
+          <div>
+            <div class="ap-title-row"><h3 class="ap-card-name">Nexitally（奶昔机场）</h3><span class="ap-tier ap-tier-flagship">旗舰商务专线</span></div>
+            <div class="ap-meta-sub">2018 年运营 · 超高端全线 IPLC/IEPL 旗舰 · 企业级冗余</div>
+          </div>
+        </div>
+        <div class="ap-price-box"><div class="ap-price-main">¥123.33 / 31天</div><div class="ap-price-sub">500GB / 月 · 顶级预算档</div></div>
+      </div>
+      <div class="ap-tagline">全链路顶级 IPLC/IEPL 国际专线配合智能边界网关调度，无廉价公网直连掺杂，定位高预算重度商务与出海企业团队。</div>
+      <div class="ap-spec-grid">
+        <div class="ap-spec"><div class="ap-spec-k">线路架构</div><div class="ap-spec-v">全线 IPLC / IEPL 国际专线 + 智能边界网关</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">主力协议与订阅</div><div class="ap-spec-v">Shadowsocks / Trojan · 支持通用订阅</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">地区覆盖</div><div class="ap-spec-v">港、台、新、日、美、欧等全球核心商务节点</div></div>
+        <div class="ap-spec"><div class="ap-spec-k">定位与门槛</div><div class="ap-spec-v">高预算个人/团队专属 · 偶尔临时关闭新注册</div></div>
+      </div>
+      <div class="ap-tags">
+        <span class="ap-tag ap-tag-ok">AI 全解锁标称</span>
+        <span class="ap-tag ap-tag-ok">Netflix / Disney+ / YouTube 8K 原生</span>
+        <span class="ap-tag ap-tag-warn">月费行业顶端</span>
+      </div>
+      <div class="ap-plans">
+        <div class="ap-plans-hd"><span>参考套餐结构（以面板实时为准）</span><span>2 档旗舰</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">Smart Access</span><span class="ap-plan-tr">500GB / 31天</span><span class="ap-plan-pr">¥123.33 / 31天</span><span class="ap-plan-nt">高预算个人旗舰档</span></div>
+        <div class="ap-plan-row"><span class="ap-plan-name">Extreme 企业定制</span><span class="ap-plan-tr">高冗余多链路</span><span class="ap-plan-pr">¥300+ / 月</span><span class="ap-plan-nt">出海企业 / 科研 / 工作室</span></div>
+      </div>
+      <div class="ap-pc-grid">
+        <div class="ap-pros"><div class="ap-pc-title">主要优势</div><ul><li>全线高冗余物理专线过境，敏感期与晚高峰口碑处于第一阵营</li><li>同时满足低延迟商务、AI 生产力工具与高清流媒体原生解锁</li></ul></div>
+        <div class="ap-cons"><div class="ap-pc-title">短板与必核对项</div><ul><li>月费 ¥123 起步处于行业最顶端，对大多数个人用户明显溢出</li><li>名额管控严格，偶尔临时关闭新用户注册</li></ul></div>
+      </div>
+      <div class="ap-card-foot">
+        <span class="ap-foot-note">已移除原参考页推广参数与跳转短链</span>
+        <span class="ap-pending">官网入口待站长核验补充 <!-- TODO: 补充 Nexitally 官方或站长邀请链接 --></span>
+      </div>
+    </article>
+  </div>
+</div>
+
+
+<h2 id="三、全维度核心参数横向对比表"><a href="#三、全维度核心参数横向对比表" class="headerlink" title="三、全维度核心参数横向对比表"></a>三、全维度核心参数横向对比表</h2><p>表格首列固定，方便在桌面端和手机端左右滑动横向对照。点击「按月均门槛排序」可切换排序，点击服务商名称可直接跳转至上方对应详细卡片。</p>
+
+<div class="ap-wrap">
+  <div class="ap-table-tools">
+    <span style="font-size:12.5px;color:#64748b">注：表内价格与 AI 解锁状态均来自 2026-12 参考快照，非本站独立实测承诺。</span>
+    <button type="button" class="ap-pill" id="ap-sort-price" data-dir="none">按月均参考门槛排序 ↕</button>
+  </div>
+  <div class="ap-table-wrap">
+    <table class="ap-matrix" id="ap-matrix">
+      <thead>
+        <tr>
+          <th>服务商</th>
+          <th>梯队定位</th>
+          <th>参考起步价</th>
+          <th>线路架构</th>
+          <th>主力协议</th>
+          <th>AI 解锁标称</th>
+          <th>不限时/年包</th>
+          <th>设备限制</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-order="1" data-price="58.6"><td><a class="ap-mx-link" href="#ap-tag">TAG 机场</a></td><td><span class="ap-tier ap-tier-global">全球与家宽</span></td><td><strong>¥154/年起</strong><br><span style="font-size:11px;color:#64748b">主力约 ¥58.7/月</span></td><td>深港 IEPL + 透传</td><td>SS (FullCone)</td><td>除港外全解锁</td><td>支持（共享年包）</td><td>10 台</td></tr>
+        <tr data-order="2" data-price="59"><td><a class="ap-mx-link" href="#ap-wgetcloud">WgetCloud</a></td><td><span class="ap-tier ap-tier-flagship">旗舰专线</span></td><td><strong>¥59/月起</strong><br><span style="font-size:11px;color:#64748b">140GB/月</span></td><td>IEPL + 多线 BGP</td><td>Trojan / SS</td><td>部分支持</td><td>不支持</td><td>严格 3 台</td></tr>
+        <tr data-order="3" data-price="20"><td><a class="ap-mx-link" href="#ap-yuntu">云图机场</a></td><td><span class="ap-tier ap-tier-flagship">旗舰专线</span></td><td><strong>¥20/月起</strong><br><span style="font-size:11px;color:#64748b">150GB · 1.0x</span></td><td>金融级专线（1x）</td><td>通用加密</td><td>全解锁</td><td>不支持</td><td>常规多端</td></tr>
+        <tr data-order="4" data-price="43.3"><td><a class="ap-mx-link" href="#ap-boostnet">BoostNet</a></td><td><span class="ap-tier ap-tier-balanced">主力均衡</span></td><td><strong>¥260/半年</strong><br><span style="font-size:11px;color:#64748b">折合 ¥43.3/月</span></td><td>三网 IEPL + 透传</td><td>AnyTLS</td><td>全解锁</td><td>不支持</td><td>软限 5 IP</td></tr>
+        <tr data-order="5" data-price="35"><td><a class="ap-mx-link" href="#ap-youtu">悠兔机场</a></td><td><span class="ap-tier ap-tier-balanced">主力均衡</span></td><td><strong>¥199/年起</strong><br><span style="font-size:11px;color:#64748b">主力约 ¥35/月</span></td><td>三网 IEPL + 隧道</td><td>AnyTLS</td><td>全解锁</td><td>支持（共享年包）</td><td>软限 5 IP</td></tr>
+        <tr data-order="6" data-price="30"><td><a class="ap-mx-link" href="#ap-jisucloud">极速Cloud</a></td><td><span class="ap-tier ap-tier-global">全球与家宽</span></td><td><strong>¥30/月起</strong><br><span style="font-size:11px;color:#64748b">28+ 地区</span></td><td>三网 CN2 GIA</td><td>VLESS</td><td>全解锁</td><td>不支持</td><td>常规多端</td></tr>
+        <tr data-order="7" data-price="25"><td><a class="ap-mx-link" href="#ap-xingdaomeng">星岛梦</a></td><td><span class="ap-tier ap-tier-balanced">主力均衡</span></td><td><strong>¥25/月</strong><br><span style="font-size:11px;color:#64748b">年包 ¥96 · 1x</span></td><td>全 IPLC/IEPL（1x）</td><td>通用加密</td><td>全解锁</td><td>支持（3 档永久）</td><td><strong>不限设备</strong></td></tr>
+        <tr data-order="8" data-price="20"><td><a class="ap-mx-link" href="#ap-u1s1">U1S1</a></td><td><span class="ap-tier ap-tier-balanced">主力均衡</span></td><td><strong>¥20–24.5/月</strong><br><span style="font-size:11px;color:#64748b">年包 ¥96</span></td><td>BGP + IEPL</td><td>VLESS / SS</td><td>全解锁</td><td>支持（288G 永久）</td><td><strong>不限设备</strong></td></tr>
+        <tr data-order="9" data-price="20"><td><a class="ap-mx-link" href="#ap-kuajieyun">跨界云</a></td><td><span class="ap-tier ap-tier-balanced">主力均衡</span></td><td><strong>¥20/月</strong><br><span style="font-size:11px;color:#64748b">330G 仅 ¥40</span></td><td>优化专线</td><td>VLESS</td><td>支持</td><td>不支持</td><td>常规多端</td></tr>
+        <tr data-order="10" data-price="14.9"><td><a class="ap-mx-link" href="#ap-cokecloud">CokeCloud</a></td><td><span class="ap-tier ap-tier-value">高性价按量</span></td><td><strong>¥14.9/月起</strong><br><span style="font-size:11px;color:#64748b">专线 ¥24.9/月</span></td><td>中转 / IEPL 双轨</td><td>通用订阅</td><td>支持</td><td>不支持</td><td>中转 5 台 / 专线<strong>不限</strong></td></tr>
+        <tr data-order="11" data-price="12"><td><a class="ap-mx-link" href="#ap-kunpeng">鲲鹏加速</a></td><td><span class="ap-tier ap-tier-value">高性价按量</span></td><td><strong>¥12/月</strong><br><span style="font-size:11px;color:#64748b">¥1 试用 · 99G</span></td><td>优化中转（1x）</td><td>通用订阅</td><td>支持</td><td>不支持</td><td>常规多端</td></tr>
+        <tr data-order="12" data-price="12"><td><a class="ap-mx-link" href="#ap-shanshuiyun">山水云</a></td><td><span class="ap-tier ap-tier-value">高性价按量</span></td><td><strong>¥12–14.99/月</strong><br><span style="font-size:11px;color:#64748b">8 折约 ¥9.6 起</span></td><td>中转 + 优化直连</td><td>通用订阅</td><td>全解锁</td><td>支持（365天/永久）</td><td>3–10 台</td></tr>
+        <tr data-order="13" data-price="3.3"><td><a class="ap-mx-link" href="#ap-mojie">魔戒机场</a></td><td><span class="ap-tier ap-tier-value">高性价按量</span></td><td><strong>¥19.9/130G</strong><br><span style="font-size:11px;color:#64748b">¥1/1GB 验证</span></td><td>公网中转（1x）</td><td>通用订阅</td><td>基础可用</td><td><strong>核心永久按量</strong></td><td><strong>不限设备</strong></td></tr>
+        <tr data-order="14" data-price="123.33"><td><a class="ap-mx-link" href="#ap-nexitally">Nexitally</a></td><td><span class="ap-tier ap-tier-flagship">旗舰专线</span></td><td><strong>¥123.33/31天</strong><br><span style="font-size:11px;color:#64748b">500GB/月</span></td><td>全线 IPLC/IEPL</td><td>SS / Trojan</td><td>全解锁</td><td>不支持</td><td>常规多端</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+
+<h2 id="四、2027-跨境网络架构、客户端与防跑路白皮书"><a href="#四、2027-跨境网络架构、客户端与防跑路白皮书" class="headerlink" title="四、2027 跨境网络架构、客户端与防跑路白皮书"></a>四、2027 跨境网络架构、客户端与防跑路白皮书</h2><p>点击下方标签页快速切换<strong>架构演进、传输等级与协议、全平台客户端矩阵、防跑路三铁律</strong>：</p>
+
+<div class="ap-wrap" id="ap-whitepaper">
+  <div class="ap-wp-nav" id="ap-wp-nav">
+    <button type="button" class="ap-tab-btn is-active" data-wp="trends">1. 架构演进与省墙法则</button>
+    <button type="button" class="ap-tab-btn" data-wp="protocols">2. 专线等级与新协议</button>
+    <button type="button" class="ap-tab-btn" data-wp="clients">3. 全平台客户端矩阵</button>
+    <button type="button" class="ap-tab-btn" data-wp="risk">4. 防跑路三铁律与避坑</button>
+  </div>
+  <div class="ap-wp-panel is-active" data-wp-panel="trends">
+    <div class="ap-info-grid">
+      <div class="ap-info-card">
+        <h4>国内公网中转洗牌后的三条路径</h4>
+        <ul>
+          <li><strong>三网 IEPL / IPLC 透传专线：</strong>物理内网隔离、不过公网墙，延迟与抖动最低（代表：Nexitally、WgetCloud、TAG、BoostNet、悠兔、星岛梦）。</li>
+          <li><strong>三网精品优化路由：</strong>依托 CN2 GIA / AS9929 / CMIN2 高等级公网路由直连，吞吐高，极端高压期韧性略逊于内网专线（代表：极速Cloud）。</li>
+          <li><strong>官方封装 / 多入口混合中转：</strong>以低倍率公网隧道或按量包压低成本，适合日常轻量分流与灾备（代表：魔戒、山水云、CokeCloud 中转档）。</li>
+        </ul>
+      </div>
+      <div class="ap-info-card">
+        <h4>地域省墙差异与晚高峰实测法则</h4>
+        <ul>
+          <li><strong>警惕区域 TLS 阻断：</strong>福建、江苏、浙江及部分高校校园网存在较严格的阻断策略，普通海外直连极易断流，优先选三网 IEPL 或优化入口。</li>
+          <li><strong>20:00–23:00 是唯一试金石：</strong>白天几乎所有机场都能跑满带宽，只有晚高峰跨网丢包率、首包延迟与 4K 起播才反映真实底子。</li>
+          <li><strong>主力 + 备用双活：</strong>把网络当生产力时，建议 1 家专线主力搭配 1 家不同上游的按量老站，杜绝单点断网。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="ap-wp-panel" data-wp-panel="protocols">
+    <div class="ap-info-grid">
+      <div class="ap-info-card">
+        <h4>底层传输等级对比</h4>
+        <ul>
+          <li><strong>IEPL（国际以太网专线）：</strong>端到端纯以太网物理电路，不过公网墙、晚高峰最稳、成本最高（通常 ¥25–¥120+/月）。</li>
+          <li><strong>IPLC（国际私用租用线路）：</strong>点对点专用电路，体感接近 IEPL；终端辨别是否“真专线”比纠结命名更关键。</li>
+          <li><strong>CN2 GIA / 三网精品：</strong>三大运营商高端商用公网路由，常规速度极快，极端高压期略逊于物理内网专线。</li>
+          <li><strong>海外中转 / 公网直连：</strong>资费最亲民（¥10–¥20/月或按量），适合轻度查阅与备用，晚高峰易受出口拥堵影响。</li>
+        </ul>
+      </div>
+      <div class="ap-info-card">
+        <h4>2027 主流代理协议演进</h4>
+        <ul>
+          <li><strong>AnyTLS（新一代主力）：</strong>BoostNet、悠兔等已切换，有效缓解传统 TLS-in-TLS 流量特征；使用前务必升级客户端（<strong>安卓 V2rayNG 暂不支持</strong>）。</li>
+          <li><strong>VLESS Reality：</strong>无需自备证书即可伪装主流 TLS 握手，抗主动探测强、损耗低，广泛用于精品路由与中转站（极速Cloud、U1S1、跨界云）。</li>
+          <li><strong>Trojan / Shadowsocks：</strong>客户端与软路由生态最成熟，搭配 IEPL/IPLC 物理内网专线时仍具备极高吞吐与低开销（TAG、WgetCloud、Nexitally）。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="ap-wp-panel" data-wp-panel="clients">
+    <div class="ap-client-grid">
+      <div class="ap-client-card"><div class="ap-client-os">Windows</div><div class="ap-client-apps">Clash Verge Rev · Clash Party · FlClash · V2rayN</div><div class="ap-client-tip">桌面办公首选 Clash Verge Rev 或 FlClash，注意保持底层 Mihomo 内核为最新版本。</div></div>
+      <div class="ap-client-card"><div class="ap-client-os">macOS</div><div class="ap-client-apps">Clash Party · Clash Verge Rev · FlClash · Surge</div><div class="ap-client-tip">Apple Silicon 原生适配完善；追求精细规则分流与抓包调试可选付费 Surge。</div></div>
+      <div class="ap-client-card"><div class="ap-client-os">iOS / iPadOS</div><div class="ap-client-apps">免费：ClashMi · ClashLite · Egern<br>付费：Shadowrocket · Stash · Loon · Quantumult X</div><div class="ap-client-tip">通常需外区 Apple ID 下载；使用 AnyTLS 服务商前务必在 App Store 更新至最新版。</div></div>
+      <div class="ap-client-card"><div class="ap-client-os">Android</div><div class="ap-client-apps">FlClash · ClashMeta for Android · Surfboard · V2rayNG</div><div class="ap-client-tip"><strong style="color:#be123c">避坑提醒：</strong>V2rayNG 暂不支持 AnyTLS，使用 BoostNet / 悠兔等 AnyTLS 机场请选 <strong>FlClash</strong>。</div></div>
+      <div class="ap-client-card"><div class="ap-client-os">Linux</div><div class="ap-client-apps">Mihomo Party · Clash Verge Rev · FlClash · ShellClash</div><div class="ap-client-tip">兼顾桌面 GUI 与无头服务器终端环境，适合开发机与 CI 环境分流。</div></div>
+      <div class="ap-client-card"><div class="ap-client-os">软路由 / 路由器</div><div class="ap-client-apps">OpenWrt（OpenClash / PassWall）· 梅林 Clash</div><div class="ap-client-tip">部署前务必确认底层已切换至新版 Mihomo 内核，旧版 Clash 内核不支持新协议。</div></div>
+    </div>
+  </div>
+  <div class="ap-wp-panel" data-wp-panel="risk">
+    <div class="ap-risk-grid">
+      <div class="ap-risk-card"><span class="ap-risk-tag">铁律一</span><h4>坚持月付，不囤长年费</h4><p>上游变动与停服不可预测；月付单价虽略高，却能把单次最大潜在损失严格锁死在几十元内。</p></div>
+      <div class="ap-risk-card"><span class="ap-risk-tag">铁律二</span><h4>陌生新站单充不超 ¥100</h4><p>警惕开业推超低价年付或永久无限流量的新站，先以 ¥1 试用或单月观察 1–2 个周期的晚高峰。</p></div>
+      <div class="ap-risk-card"><span class="ap-risk-tag">铁律三</span><h4>主力 + 备用双活组合</h4><p>挑选两家上游不同的服务商（如 1 家 IEPL 主力 + 1 家多年运营的按量老站），彻底消除单点失联。</p></div>
+    </div>
+    <div class="ap-info-card">
+      <h4>下单前必查的 4 个隐形细节</h4>
+      <ul>
+        <li><strong>看清节点倍率：</strong>标注 <code>2x / 2.5x</code> 的专线代表消耗 1GB 扣 2–2.5GB，下载大文件或同步网盘前请切回 <code>1x</code> 或低倍率节点。</li>
+        <li><strong>区分付款周期与重置周期：</strong>绝大多数年付仍是“每月定额重置、月底清零”而非全年共享总额；买不限时包时也需确认是否暗含 365 天有效期以及重复购买是否覆盖。</li>
+        <li><strong>核对通用订阅形态：</strong>依赖 Clash Verge Rev、Shadowrocket 或软路由分流的用户，下单前务必确认支持通用订阅，避免买到封闭专属客户端套餐。</li>
+        <li><strong>严守订阅链接隐私：</strong>用独立境外邮箱注册，切勿把个人订阅链接或二维码发给他人或提交至公开代码仓库（链接内通常含账户凭据）。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<h2 id="五、选型与实战常见问题（FAQ）"><a href="#五、选型与实战常见问题（FAQ）" class="headerlink" title="五、选型与实战常见问题（FAQ）"></a>五、选型与实战常见问题（FAQ）</h2>
+<div class="ap-wrap">
+  <div class="ap-faq">
+    <details open>
+      <summary>1. 机场和传统商业 VPN 在体验上有什么本质差异？</summary>
+      <div class="ap-faq-body">传统商业 VPN 多采用通用加密隧道与封闭客户端，在晚高峰及复杂跨境网络下容易握手慢或全局拖慢国内网站。现代机场基于 Shadowsocks / Trojan / VLESS / AnyTLS 等轻量代理协议，支持客户端按域名精细分流（国内直连、AI 域名定向分流），配合 IEPL/IPLC 物理专线时在延迟与吞吐上通常明显领先传统商业 VPN。</div>
+    </details>
+    <details>
+      <summary>2. 重度使用 ChatGPT、Claude、Gemini 等 AI 工具应该怎么挑节点？</summary>
+      <div class="ap-faq-body">AI 平台对出口 IP 纯净度和地区风控极严，“能打开首页”不代表“能稳定对话、调用 API 或不触发封号风控”。香港出口普遍受限，建议优先选择明确标注非港全解锁或带原生/家宽资源的梯队（如 TAG、BoostNet、U1S1、星岛梦、极速Cloud），并在客户端规则中把 <code>openai.com</code>、<code>claude.ai</code>、<code>anthropic.com</code>、<code>gemini.google.com</code> 固定到美、日、新纯净节点，避免自动测速频繁跳 IP。</div>
+    </details>
+    <details>
+      <summary>3. 每月只用 20–40GB 的轻度用户，选月付还是不限时包？</summary>
+      <div class="ap-faq-body">低频用户选不限时按量包往往能省下超过一半开支：如魔戒 ¥19.9/130GB 永不过期、山水云 128GB 365 天福利包、U1S1 与星岛梦的不限时流量包；如果同时需要 90+ 国家冷门地区或原生家宽做备用，TAG 的 ¥154/年 200GB 共享年包非常实用。</div>
+    </details>
+    <details>
+      <summary>4. 市面上几块钱 1000GB 的超低价机场靠谱吗？</summary>
+      <div class="ap-faq-body">极低价超大流量通常伴随三种隐性代价：廉价“月抛”直连机导致节点频繁失效、看似几十条线路实则挤在同一组拥堵入口、或短期低价收割后停服。低预算应急宁可选择运营多年的按量老站（如魔戒）或支持 ¥1 先测后买的月付方案，也不要轻信违背带宽成本常识的“永久无限流量”。</div>
+    </details>
+    <details>
+      <summary>5. 订阅导入客户端后超时或连不上，如何快速排查？</summary>
+      <div class="ap-faq-body">按四步依次排查可定位 90% 的故障：① <strong>核对系统时间</strong>，开启“自动设置时间”，本地时间偏差超 1 分钟会导致加密握手直接失败；② <strong>升级客户端与内核</strong>，AnyTLS / VLESS 需要新版客户端（安卓 AnyTLS 请换 FlClash，勿用旧版 V2rayNG）；③ <strong>手动点击更新订阅</strong>，拉取最新入口域名与端口；④ <strong>排查冲突</strong>，关闭浏览器代理插件与其他并行 VPN，省墙较严地区优先切 IEPL 专线或开启 TUN 模式。</div>
+    </details>
+  </div>
+</div>
+<div class="ap-toast" id="ap-toast">已复制到剪贴板</div>
+<script>
+(function(){
+  var DATA = [
+    {id:"tag",name:"TAG 机场",tier:"全球与家宽",price:"¥154/年起",sortPrice:58.6,useCases:["business","media","ai"],iepl:true,res:true,payg:true,unlim:false,base:96,directUrl:"https://user.tagss14.pro/#/auth/OSTBcaDI"},
+    {id:"wgetcloud",name:"WgetCloud",tier:"旗舰专线",price:"¥59/月起",sortPrice:59,useCases:["business"],iepl:true,res:false,payg:false,unlim:false,base:93,directUrl:"https://invite.wgetcloud.ltd/auth/register?code=M2RHR3"},
+    {id:"yuntu",name:"云图机场",tier:"旗舰专线",price:"¥20/月起",sortPrice:20,useCases:["business","ai"],iepl:true,res:false,payg:false,unlim:false,base:92},
+    {id:"boostnet",name:"BoostNet",tier:"主力均衡",price:"¥260/半年",sortPrice:43.3,useCases:["business","ai","media"],iepl:true,res:false,payg:false,unlim:false,base:92},
+    {id:"youtu",name:"悠兔机场",tier:"主力均衡",price:"¥199/年起",sortPrice:35,useCases:["business","ai","backup"],iepl:true,res:false,payg:true,unlim:false,base:91},
+    {id:"jisucloud",name:"极速Cloud",tier:"全球与家宽",price:"¥30/月起",sortPrice:30,useCases:["media","ai","business"],iepl:false,res:true,payg:false,unlim:false,base:90},
+    {id:"xingdaomeng",name:"星岛梦",tier:"主力均衡",price:"¥25/月",sortPrice:25,useCases:["business","ai","media","backup"],iepl:true,res:true,payg:true,unlim:true,base:89},
+    {id:"u1s1",name:"U1S1",tier:"主力均衡",price:"¥20–24.5/月",sortPrice:20,useCases:["business","ai","media","backup"],iepl:true,res:false,payg:true,unlim:true,base:89},
+    {id:"kuajieyun",name:"跨界云",tier:"主力均衡",price:"¥20/月",sortPrice:20,useCases:["ai","media","backup"],iepl:true,res:false,payg:false,unlim:false,base:88},
+    {id:"cokecloud",name:"CokeCloud",tier:"高性价按量",price:"¥14.9/月起",sortPrice:14.9,useCases:["backup","media","ai"],iepl:true,res:false,payg:false,unlim:true,base:87,directUrl:"https://keleb.ih004.com/#/register?code=xiko3tCf"},
+    {id:"kunpeng",name:"鲲鹏加速",tier:"高性价按量",price:"¥12/月",sortPrice:12,useCases:["backup","ai"],iepl:false,res:false,payg:false,unlim:false,base:87},
+    {id:"shanshuiyun",name:"山水云",tier:"高性价按量",price:"¥12–14.99/月",sortPrice:12,useCases:["backup","ai","media"],iepl:false,res:false,payg:true,unlim:false,base:86},
+    {id:"mojie",name:"魔戒机场",tier:"高性价按量",price:"¥19.9/130G",sortPrice:3.3,useCases:["backup"],iepl:false,res:false,payg:true,unlim:true,base:85},
+    {id:"nexitally",name:"Nexitally",tier:"旗舰专线",price:"¥123.33/31天",sortPrice:123.33,useCases:["business"],iepl:true,res:false,payg:false,unlim:false,base:94}
+  ];
+  var advState = {useCase:"business",budget:"any",extra:"any"};
+  var advOut = document.getElementById("ap-adv-results");
+  var useLabels = {business:"商务高稳专线契合",ai:"AI 平台解锁定位清晰",media:"4K 流媒体 / 跨区能力强",backup:"按量或低成本备用省心"};
+  function renderAdvisor(){
+    if(!advOut) return;
+    var list = DATA.map(function(d){
+      var pts = d.base, reasons = [];
+      if(d.useCases.indexOf(advState.useCase) >= 0){ pts += 22; reasons.push(useLabels[advState.useCase]); }
+      if(advState.useCase === "business" && d.iepl){ pts += 8; reasons.push("IEPL/IPLC 专线架构"); }
+      if(advState.useCase === "media" && d.res){ pts += 10; reasons.push("具备原生 / 家宽 IP 优势"); }
+      if(advState.useCase === "backup" && d.payg){ pts += 14; reasons.push("支持不限时或共享年包"); }
+      if(advState.budget === "low"){ if(d.sortPrice <= 20){ pts += 18; reasons.push("契合 ¥20/月以内预算"); } else pts -= 26; }
+      else if(advState.budget === "mid"){ if(d.sortPrice > 14 && d.sortPrice <= 60){ pts += 16; reasons.push("处于 ¥20–¥60 主力预算带"); } else if(d.sortPrice > 80) pts -= 20; }
+      else if(advState.budget === "high"){ if(d.sortPrice >= 50){ pts += 16; reasons.push("匹配高冗余旗舰预算"); } }
+      if(advState.extra === "payg"){ if(d.payg){ pts += 16; reasons.push("含不限时或共享年包"); } else pts -= 18; }
+      if(advState.extra === "unlimited"){ if(d.unlim){ pts += 16; reasons.push("不限制同时在线设备"); } else pts -= 18; }
+      if(d.id === "nexitally" && advState.budget !== "high") pts -= 18;
+      if(!reasons.length) reasons.push("综合定位均衡，可按需对比");
+      return {d:d, pts:pts, reasons:reasons.slice(0,3)};
+    }).sort(function(a,b){ return b.pts - a.pts; }).slice(0,3);
+    advOut.innerHTML = list.map(function(item, i){
+      var d = item.d;
+      var cta = d.directUrl ? '<a class="ap-btn-sm ap-btn-primary" href="'+d.directUrl+'" target="_blank" rel="sponsored noopener noreferrer">直达注册</a>' : '';
+      return '<div class="ap-rec-card"><div><div class="ap-rec-top"><span class="ap-rec-rank">匹配 #'+(i+1)+'</span><span class="ap-rec-price">'+d.price+'</span></div><div class="ap-rec-name">'+d.name+'</div><div class="ap-rec-reasons">'+item.reasons.map(function(r){return '<span>'+r+'</span>';}).join('')+'</div></div><div class="ap-rec-actions"><a class="ap-btn-sm ap-btn-ghost" href="#ap-'+d.id+'">查看评测卡</a>'+cta+'</div></div>';
+    }).join('');
+  }
+  var advBox = document.getElementById("ap-advisor");
+  if(advBox){
+    advBox.addEventListener("click", function(e){
+      var btn = e.target.closest(".ap-pill");
+      if(!btn) return;
+      var grp = btn.parentElement.getAttribute("data-group");
+      advState[grp] = btn.getAttribute("data-val");
+      btn.parentElement.querySelectorAll(".ap-pill").forEach(function(b){ b.classList.toggle("is-active", b === btn); });
+      renderAdvisor();
+    });
+    renderAdvisor();
+  }
+  /* Filter Cards */
+  var curTier = "all", activeFlags = {};
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#ap-cards .ap-card"));
+  var countHint = document.getElementById("ap-count-hint");
+  function applyFilters(){
+    var shown = 0;
+    cards.forEach(function(c){
+      var ok = (curTier === "all" || c.getAttribute("data-tier") === curTier);
+      if(ok){
+        Object.keys(activeFlags).forEach(function(k){
+          if(activeFlags[k] && c.getAttribute("data-"+k) !== "1") ok = false;
+        });
+      }
+      c.classList.toggle("ap-hidden", !ok);
+      if(ok) shown++;
+    });
+    if(countHint) countHint.textContent = "当前显示 " + shown + " / " + cards.length + " 家";
+  }
+  var tierTabs = document.getElementById("ap-tier-tabs");
+  if(tierTabs){
+    tierTabs.addEventListener("click", function(e){
+      var btn = e.target.closest(".ap-tab-btn");
+      if(!btn) return;
+      curTier = btn.getAttribute("data-tier");
+      tierTabs.querySelectorAll(".ap-tab-btn").forEach(function(b){ b.classList.toggle("is-active", b === btn); });
+      applyFilters();
+    });
+  }
+  var chipRow = document.getElementById("ap-chip-row");
+  if(chipRow){
+    chipRow.addEventListener("click", function(e){
+      var btn = e.target.closest(".ap-chip-btn");
+      if(!btn) return;
+      var flag = btn.getAttribute("data-flag");
+      activeFlags[flag] = !activeFlags[flag];
+      btn.classList.toggle("is-active", activeFlags[flag]);
+      applyFilters();
+    });
+  }
+  /* Matrix price sort */
+  var sortBtn = document.getElementById("ap-sort-price");
+  var tbody = document.querySelector("#ap-matrix tbody");
+  if(sortBtn && tbody){
+    sortBtn.addEventListener("click", function(){
+      var dir = sortBtn.getAttribute("data-dir");
+      var next = dir === "asc" ? "desc" : (dir === "desc" ? "none" : "asc");
+      sortBtn.setAttribute("data-dir", next);
+      sortBtn.classList.toggle("is-active", next !== "none");
+      sortBtn.textContent = next === "asc" ? "月均参考门槛：低 → 高" : (next === "desc" ? "月均参考门槛：高 → 低" : "按月均参考门槛排序 ↕");
+      var rows = Array.prototype.slice.call(tbody.querySelectorAll("tr"));
+      rows.sort(function(a,b){
+        if(next === "none") return Number(a.getAttribute("data-order")) - Number(b.getAttribute("data-order"));
+        var pa = Number(a.getAttribute("data-price")), pb = Number(b.getAttribute("data-price"));
+        return next === "asc" ? pa - pb : pb - pa;
+      });
+      rows.forEach(function(r){ tbody.appendChild(r); });
+    });
+  }
+  /* Whitepaper Tabs */
+  var wpNav = document.getElementById("ap-wp-nav");
+  if(wpNav){
+    wpNav.addEventListener("click", function(e){
+      var btn = e.target.closest(".ap-tab-btn");
+      if(!btn) return;
+      var key = btn.getAttribute("data-wp");
+      wpNav.querySelectorAll(".ap-tab-btn").forEach(function(b){ b.classList.toggle("is-active", b === btn); });
+      document.querySelectorAll("#ap-whitepaper .ap-wp-panel").forEach(function(p){
+        p.classList.toggle("is-active", p.getAttribute("data-wp-panel") === key);
+      });
+    });
+  }
+  /* Copy coupon / invite code */
+  var toast = document.getElementById("ap-toast"), toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+  document.addEventListener("click", function(e){
+    var el = e.target.closest("[data-copy]");
+    if(!el) return;
+    var val = el.getAttribute("data-copy");
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(val).then(function(){ showToast("已复制：" + val); }).catch(function(){ showToast("请手动复制：" + val); });
+    } else {
+      showToast("请手动复制：" + val);
+    }
+  });
+})();
+</script>
+
+
+<hr>
+<h2 id="参考来源与维护说明"><a href="#参考来源与维护说明" class="headerlink" title="参考来源与维护说明"></a>参考来源与维护说明</h2><ul>
+<li>本文核心服务商清单与参数基准参考自：<span class="exturl" data-url="aHR0cHM6Ly9qaWNoYW5nLm14c29uZy5jb20v">星梦评测（jichang.mxsong.com）<i class="fa fa-external-link-alt"></i></span>（2026 年 12 月基准快照）。</li>
+<li>站内关联阅读：<a href="/post/CokeCloud/">CokeCloud 可乐云使用记录与常见问题</a>。</li>
+<li>后续若本站补充独立晚高峰测速或完成更多服务商官网入口核验，将在本文顶部同步更新 <code>updated</code> 日期并单独标明实测项。</li>
+</ul>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+          <div class="reward-container">
+  <div>如果觉得我的文章对您有用，请随意打赏。您的支持将鼓励我继续创作！</div>
+  <button>
+    赞赏
+  </button>
+  <div class="post-reward">
+      <div>
+        <img src="/images/wechatpay.png" alt="Ray 微信">
+        <span>微信</span>
+      </div>
+
+  </div>
+</div>
+
+          <div class="post-tags">
+              <a href="/tags/VPN/" rel="tag"># VPN</a>
+              <a href="/tags/%E6%9C%BA%E5%9C%BA%E8%AF%84%E6%B5%8B/" rel="tag"># 机场评测</a>
+              <a href="/tags/IEPL%E4%B8%93%E7%BA%BF/" rel="tag"># IEPL专线</a>
+              <a href="/tags/AnyTLS/" rel="tag"># AnyTLS</a>
+              <a href="/tags/%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91/" rel="tag"># 科学上网</a>
+              <a href="/tags/%E9%80%89%E5%9E%8B%E6%8C%87%E5%8D%97/" rel="tag"># 选型指南</a>
+          </div>
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/post/plasma-one-virtual-card-guide/" rel="prev" title="Plasma One 开卡教程：申请门槛、KYC 认证、卡片档位与充消费全流程">
+                  <i class="fa fa-chevron-left"></i> Plasma One 开卡教程：申请门槛、KYC 认证、卡片档位与充消费全流程
+                </a>
+            </div>
+            <div class="post-nav-item">
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+    <div class="comments gitalk-container"></div>
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+
+<div class="copyright">
+  &copy; 
+  <span itemprop="copyrightYear">2026</span>
+  <span class="with-love">
+    <i class="fa fa-heart"></i>
+  </span>
+  <span class="author" itemprop="copyrightHolder">Ray</span>
+</div>
+<div class="busuanzi-count">
+    <span class="post-meta-item" id="busuanzi_container_site_uv">
+      <span class="post-meta-item-icon">
+        <i class="fa fa-user"></i>
+      </span>
+      <span class="site-uv" title="总访客量">
+        <span id="busuanzi_value_site_uv"></span>
+      </span>
+    </span>
+    <span class="post-meta-item" id="busuanzi_container_site_pv">
+      <span class="post-meta-item-icon">
+        <i class="fa fa-eye"></i>
+      </span>
+      <span class="site-pv" title="总访问量">
+        <span id="busuanzi_value_site_pv"></span>
+      </span>
+    </span>
+</div>
+  <div class="powered-by">由 <span class="exturl" data-url="aHR0cHM6Ly9oZXhvLmlv">Hexo</span> & <span class="exturl" data-url="aHR0cHM6Ly90aGVtZS1uZXh0LmpzLm9yZw==">NexT.Gemini</span> 强力驱动
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous"></script>
+<script src="/js/comments.js"></script><script src="/js/utils.js"></script><script src="/js/motion.js"></script><script src="/js/next-boot.js"></script>
+
+  
+<script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.4.0/search.js" integrity="sha256-vXZMYLEqsROAXkEw93GGIvaB2ab+QW6w3+1ahD9nXXA=" crossorigin="anonymous"></script>
+<script src="/js/third-party/search/local-search.js"></script>
+
+
+
+
+
+  
+  <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/gitalk/1.8.0/gitalk.css" integrity="sha256-AJnUHL7dBv6PGaeyPQJcgQPDjt/Hn/PvYZde1iqfp8U=" crossorigin="anonymous">
+
+<script class="next-config" data-name="gitalk" type="application/json">{"enable":true,"github_id":"iamlay","repo":"gitalk","client_id":"798848f6f91162435156","client_secret":"d9b621213c7353cfa8b2286491f877ef4507da1e","admin_user":"iamlay","distraction_free_mode":true,"proxy":"https://cors-anywhere.azm.workers.dev/https://github.com/login/oauth/access_token","language":"zh-CN","js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/gitalk/1.8.0/gitalk.min.js","integrity":"sha256-MVK9MGD/XJaGyIghSVrONSnoXoGh3IFxLw0zfvzpxR4="},"path_md5":"1b75003a76d67b7ce1088218a4a898e8"}</script>
+<script src="/js/third-party/comments/gitalk.js"></script>
+
+</body>
+</html>
