@@ -1,0 +1,16 @@
+links/index.html
+  h_523b24c2ba7179 36,38,317-326,329
+sitemap.xml
+  h_523b24c2ba7179 4-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1c0e2f0b6a9b97afdf822efd1b066d7ae5d64640",
+  "prompts": {},
+  "humans": {
+    "h_523b24c2ba7179": {
+      "author": "Ray <1187074543@qq.com>"
+    }
+  }
+}
